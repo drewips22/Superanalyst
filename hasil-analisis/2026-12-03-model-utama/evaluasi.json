@@ -1,0 +1,639 @@
+{
+  "schema_version": "superanalyst-matchday-evaluation-v1",
+  "matchday_wib": "2026-12-03",
+  "verified_at": "2026-12-05T12:39:57+07:00",
+  "model": "Model Utama",
+  "analysis_method": "qualitative_superanalyst_national_team_pilot_v1",
+  "resolution": "90 menit + tambahan waktu",
+  "sources": {
+    "sky": "https://www.skysports.com/football-scores-fixtures/2026-12-02",
+    "como": "https://www.comofootball.com/en/como-1907-cremonese-0-2-match-report-coppa-italia/",
+    "realmadrid": "https://www.realmadrid.com/es-ES/futbol/partidos/la-liga/real-sociedad-real-madrid/02-12-2026",
+    "barcelona": "https://www.fcbarcelona.com/en/football/first-team/news/4617833/fc-barcelona-2-1-atletico-madrid-lead-extended"
+  },
+  "groups": [
+    {
+      "id": "epl-coppa",
+      "label": "Premier League dan Coppa Italia",
+      "snapshot": {
+        "id": "594b66743a2248ce945234d04a8da77d",
+        "sha256": "05627380304bfe01a9ea9f8e14231225df2d5b2fcae97937014fcc630e052785",
+        "input_sha256": "d6ecf86deeaeb67f026c8745ec77bfb54e4d6a3b1cef41ea34a35fbe7046269a",
+        "as_of": "2026-12-02T22:01:10+07:00",
+        "recorded_at": "2026-12-02T15:02:40.033600+00:00",
+        "focus_order": [
+          "football-2026-12-02-1557490",
+          "football-2026-12-02-1557493",
+          "football-2026-12-02-1637926",
+          "football-2026-12-02-1557495"
+        ]
+      },
+      "metrics": {
+        "1x2": {
+          "correct": 3,
+          "evaluated": 5,
+          "predicted": 5,
+          "accuracy": 0.6,
+          "considered": 9,
+          "observations": 4,
+          "unresolved": 0
+        },
+        "btts": {
+          "correct": 3,
+          "evaluated": 3,
+          "predicted": 3,
+          "accuracy": 1.0,
+          "considered": 9,
+          "observations": 6,
+          "unresolved": 0
+        },
+        "total_2_5": {
+          "correct": 2,
+          "evaluated": 2,
+          "predicted": 2,
+          "accuracy": 1.0,
+          "considered": 9,
+          "observations": 7,
+          "unresolved": 0
+        }
+      },
+      "focus": {
+        "correct": 3,
+        "evaluated": 4,
+        "published": 4
+      },
+      "matches": [
+        {
+          "match_id": "football-2026-12-02-1557490",
+          "fixture": "Chelsea vs Crystal Palace",
+          "home_team": "Chelsea",
+          "away_team": "Crystal Palace",
+          "competition": "Premier League · pekan 13",
+          "kickoff_at": "2026-12-03T02:30:00+07:00",
+          "result_90m": {
+            "match_id": "football-2026-12-02-1557490",
+            "home_goals": 2,
+            "away_goals": 1,
+            "scope": "90m",
+            "status": "completed",
+            "source_id": "sky"
+          },
+          "actual_targets": {
+            "1x2": "H",
+            "btts": true,
+            "total_2_5": "over"
+          },
+          "forecast_targets": {
+            "1x2": {
+              "pick": "H",
+              "confidence": "medium",
+              "status": "provisional"
+            },
+            "btts": {
+              "pick": true,
+              "confidence": "low",
+              "status": "provisional"
+            },
+            "total_2_5": {
+              "pick": "over",
+              "confidence": "medium",
+              "status": "provisional"
+            }
+          },
+          "correct": {
+            "1x2": true,
+            "btts": true,
+            "total_2_5": true
+          },
+          "focus_target": "total_2_5",
+          "focus_correct": true
+        },
+        {
+          "match_id": "football-2026-12-02-1557492",
+          "fixture": "Hull City vs Nottingham Forest",
+          "home_team": "Hull City",
+          "away_team": "Nottingham Forest",
+          "competition": "Premier League · pekan 13",
+          "kickoff_at": "2026-12-03T02:30:00+07:00",
+          "result_90m": {
+            "match_id": "football-2026-12-02-1557492",
+            "home_goals": 1,
+            "away_goals": 1,
+            "scope": "90m",
+            "status": "completed",
+            "source_id": "sky"
+          },
+          "actual_targets": {
+            "1x2": "D",
+            "btts": true,
+            "total_2_5": "under"
+          },
+          "forecast_targets": {
+            "1x2": {
+              "pick": null,
+              "confidence": null,
+              "status": "observasi"
+            },
+            "btts": {
+              "pick": null,
+              "confidence": null,
+              "status": "observasi"
+            },
+            "total_2_5": {
+              "pick": null,
+              "confidence": null,
+              "status": "observasi"
+            }
+          },
+          "correct": {
+            "1x2": null,
+            "btts": null,
+            "total_2_5": null
+          },
+          "focus_target": null,
+          "focus_correct": null
+        },
+        {
+          "match_id": "football-2026-12-02-1557493",
+          "fixture": "Liverpool vs Sunderland",
+          "home_team": "Liverpool",
+          "away_team": "Sunderland",
+          "competition": "Premier League · pekan 13",
+          "kickoff_at": "2026-12-03T02:30:00+07:00",
+          "result_90m": {
+            "match_id": "football-2026-12-02-1557493",
+            "home_goals": 2,
+            "away_goals": 1,
+            "scope": "90m",
+            "status": "completed",
+            "source_id": "sky"
+          },
+          "actual_targets": {
+            "1x2": "H",
+            "btts": true,
+            "total_2_5": "over"
+          },
+          "forecast_targets": {
+            "1x2": {
+              "pick": "H",
+              "confidence": "medium",
+              "status": "provisional"
+            },
+            "btts": {
+              "pick": null,
+              "confidence": null,
+              "status": "observasi"
+            },
+            "total_2_5": {
+              "pick": null,
+              "confidence": null,
+              "status": "observasi"
+            }
+          },
+          "correct": {
+            "1x2": true,
+            "btts": null,
+            "total_2_5": null
+          },
+          "focus_target": "1x2",
+          "focus_correct": true
+        },
+        {
+          "match_id": "football-2026-12-02-1557494",
+          "fixture": "Manchester City vs Leeds United",
+          "home_team": "Manchester City",
+          "away_team": "Leeds United",
+          "competition": "Premier League · pekan 13",
+          "kickoff_at": "2026-12-03T02:30:00+07:00",
+          "result_90m": {
+            "match_id": "football-2026-12-02-1557494",
+            "home_goals": 2,
+            "away_goals": 0,
+            "scope": "90m",
+            "status": "completed",
+            "source_id": "sky"
+          },
+          "actual_targets": {
+            "1x2": "H",
+            "btts": false,
+            "total_2_5": "under"
+          },
+          "forecast_targets": {
+            "1x2": {
+              "pick": "H",
+              "confidence": "low",
+              "status": "provisional"
+            },
+            "btts": {
+              "pick": null,
+              "confidence": null,
+              "status": "observasi"
+            },
+            "total_2_5": {
+              "pick": null,
+              "confidence": null,
+              "status": "observasi"
+            }
+          },
+          "correct": {
+            "1x2": true,
+            "btts": null,
+            "total_2_5": null
+          },
+          "focus_target": null,
+          "focus_correct": null
+        },
+        {
+          "match_id": "football-2026-12-02-1557487",
+          "fixture": "Aston Villa vs Everton",
+          "home_team": "Aston Villa",
+          "away_team": "Everton",
+          "competition": "Premier League · pekan 13",
+          "kickoff_at": "2026-12-03T03:15:00+07:00",
+          "result_90m": {
+            "match_id": "football-2026-12-02-1557487",
+            "home_goals": 2,
+            "away_goals": 1,
+            "scope": "90m",
+            "status": "completed",
+            "source_id": "sky"
+          },
+          "actual_targets": {
+            "1x2": "H",
+            "btts": true,
+            "total_2_5": "over"
+          },
+          "forecast_targets": {
+            "1x2": {
+              "pick": null,
+              "confidence": null,
+              "status": "observasi"
+            },
+            "btts": {
+              "pick": null,
+              "confidence": null,
+              "status": "observasi"
+            },
+            "total_2_5": {
+              "pick": null,
+              "confidence": null,
+              "status": "observasi"
+            }
+          },
+          "correct": {
+            "1x2": null,
+            "btts": null,
+            "total_2_5": null
+          },
+          "focus_target": null,
+          "focus_correct": null
+        },
+        {
+          "match_id": "football-2026-12-02-1557488",
+          "fixture": "Bournemouth vs Brighton",
+          "home_team": "Bournemouth",
+          "away_team": "Brighton",
+          "competition": "Premier League · pekan 13",
+          "kickoff_at": "2026-12-03T03:15:00+07:00",
+          "result_90m": {
+            "match_id": "football-2026-12-02-1557488",
+            "home_goals": 0,
+            "away_goals": 0,
+            "scope": "90m",
+            "status": "completed",
+            "source_id": "sky"
+          },
+          "actual_targets": {
+            "1x2": "D",
+            "btts": false,
+            "total_2_5": "under"
+          },
+          "forecast_targets": {
+            "1x2": {
+              "pick": "H",
+              "confidence": "low",
+              "status": "provisional"
+            },
+            "btts": {
+              "pick": null,
+              "confidence": null,
+              "status": "observasi"
+            },
+            "total_2_5": {
+              "pick": null,
+              "confidence": null,
+              "status": "observasi"
+            }
+          },
+          "correct": {
+            "1x2": false,
+            "btts": null,
+            "total_2_5": null
+          },
+          "focus_target": null,
+          "focus_correct": null
+        },
+        {
+          "match_id": "football-2026-12-02-1557489",
+          "fixture": "Brentford vs Arsenal",
+          "home_team": "Brentford",
+          "away_team": "Arsenal",
+          "competition": "Premier League · pekan 13",
+          "kickoff_at": "2026-12-03T03:15:00+07:00",
+          "result_90m": {
+            "match_id": "football-2026-12-02-1557489",
+            "home_goals": 1,
+            "away_goals": 1,
+            "scope": "90m",
+            "status": "completed",
+            "source_id": "sky"
+          },
+          "actual_targets": {
+            "1x2": "D",
+            "btts": true,
+            "total_2_5": "under"
+          },
+          "forecast_targets": {
+            "1x2": {
+              "pick": null,
+              "confidence": null,
+              "status": "observasi"
+            },
+            "btts": {
+              "pick": null,
+              "confidence": null,
+              "status": "observasi"
+            },
+            "total_2_5": {
+              "pick": null,
+              "confidence": null,
+              "status": "observasi"
+            }
+          },
+          "correct": {
+            "1x2": null,
+            "btts": null,
+            "total_2_5": null
+          },
+          "focus_target": null,
+          "focus_correct": null
+        },
+        {
+          "match_id": "football-2026-12-02-1557495",
+          "fixture": "Newcastle vs Manchester United",
+          "home_team": "Newcastle",
+          "away_team": "Manchester United",
+          "competition": "Premier League · pekan 13",
+          "kickoff_at": "2026-12-03T03:15:00+07:00",
+          "result_90m": {
+            "match_id": "football-2026-12-02-1557495",
+            "home_goals": 2,
+            "away_goals": 1,
+            "scope": "90m",
+            "status": "completed",
+            "source_id": "sky"
+          },
+          "actual_targets": {
+            "1x2": "H",
+            "btts": true,
+            "total_2_5": "over"
+          },
+          "forecast_targets": {
+            "1x2": {
+              "pick": null,
+              "confidence": null,
+              "status": "observasi"
+            },
+            "btts": {
+              "pick": true,
+              "confidence": "low",
+              "status": "provisional"
+            },
+            "total_2_5": {
+              "pick": "over",
+              "confidence": "medium",
+              "status": "provisional"
+            }
+          },
+          "correct": {
+            "1x2": null,
+            "btts": true,
+            "total_2_5": true
+          },
+          "focus_target": "total_2_5",
+          "focus_correct": true
+        },
+        {
+          "match_id": "football-2026-12-02-1637926",
+          "fixture": "Como vs Cremonese",
+          "home_team": "Como",
+          "away_team": "Cremonese",
+          "competition": "Coppa Italia · 16 besar",
+          "kickoff_at": "2026-12-03T03:00:00+07:00",
+          "result_90m": {
+            "match_id": "football-2026-12-02-1637926",
+            "home_goals": 0,
+            "away_goals": 2,
+            "scope": "90m",
+            "status": "completed",
+            "source_id": "como"
+          },
+          "actual_targets": {
+            "1x2": "A",
+            "btts": false,
+            "total_2_5": "under"
+          },
+          "forecast_targets": {
+            "1x2": {
+              "pick": "H",
+              "confidence": "medium",
+              "status": "provisional"
+            },
+            "btts": {
+              "pick": false,
+              "confidence": "low",
+              "status": "provisional"
+            },
+            "total_2_5": {
+              "pick": null,
+              "confidence": null,
+              "status": "observasi"
+            }
+          },
+          "correct": {
+            "1x2": false,
+            "btts": true,
+            "total_2_5": null
+          },
+          "focus_target": "1x2",
+          "focus_correct": false
+        }
+      ]
+    },
+    {
+      "id": "laliga",
+      "label": "LaLiga",
+      "snapshot": {
+        "id": "78808196684d4bc9ba388dad00eb274d",
+        "sha256": "ba331a09934352396ef7d2a79ac9959c2c87da0f7f0f666743369bd158f5fffe",
+        "input_sha256": "9f900e79b6a57d0c6412daf20c89e99fb107cd5eb7d5c59577ddf42619ff8a00",
+        "as_of": "2026-12-02T18:39:08+07:00",
+        "recorded_at": "2026-12-02T11:40:10.992383+00:00",
+        "focus_order": null
+      },
+      "metrics": {
+        "1x2": {
+          "correct": 2,
+          "evaluated": 2,
+          "predicted": 2,
+          "accuracy": 1.0,
+          "considered": 2,
+          "observations": 0,
+          "unresolved": 0
+        },
+        "btts": {
+          "correct": 1,
+          "evaluated": 1,
+          "predicted": 1,
+          "accuracy": 1.0,
+          "considered": 2,
+          "observations": 1,
+          "unresolved": 0
+        },
+        "total_2_5": {
+          "correct": 2,
+          "evaluated": 2,
+          "predicted": 2,
+          "accuracy": 1.0,
+          "considered": 2,
+          "observations": 0,
+          "unresolved": 0
+        }
+      },
+      "focus": {
+        "correct": 2,
+        "evaluated": 2,
+        "published": 2
+      },
+      "matches": [
+        {
+          "match_id": "laliga-2026-27-md23-real-sociedad-real-madrid",
+          "fixture": "Real Sociedad vs Real Madrid",
+          "home_team": "Real Sociedad",
+          "away_team": "Real Madrid",
+          "competition": "LaLiga 2026/27 · Jornada 23",
+          "kickoff_at": "2026-12-03T01:00:00+07:00",
+          "result_90m": {
+            "match_id": "laliga-2026-27-md23-real-sociedad-real-madrid",
+            "home_goals": 0,
+            "away_goals": 4,
+            "scope": "90m",
+            "status": "completed",
+            "source_id": "realmadrid"
+          },
+          "actual_targets": {
+            "1x2": "A",
+            "btts": false,
+            "total_2_5": "over"
+          },
+          "forecast_targets": {
+            "1x2": {
+              "pick": "A",
+              "confidence": "medium",
+              "status": "provisional"
+            },
+            "btts": {
+              "pick": null,
+              "confidence": null,
+              "status": "observasi"
+            },
+            "total_2_5": {
+              "pick": "over",
+              "confidence": "medium",
+              "status": "provisional"
+            }
+          },
+          "correct": {
+            "1x2": true,
+            "btts": null,
+            "total_2_5": true
+          },
+          "focus_target": "total_2_5",
+          "focus_correct": true
+        },
+        {
+          "match_id": "laliga-2026-27-md23-barcelona-atletico-madrid",
+          "fixture": "Barcelona vs Atlético Madrid",
+          "home_team": "Barcelona",
+          "away_team": "Atlético Madrid",
+          "competition": "LaLiga 2026/27 · Jornada 23",
+          "kickoff_at": "2026-12-03T03:30:00+07:00",
+          "result_90m": {
+            "match_id": "laliga-2026-27-md23-barcelona-atletico-madrid",
+            "home_goals": 2,
+            "away_goals": 1,
+            "scope": "90m",
+            "status": "completed",
+            "source_id": "barcelona"
+          },
+          "actual_targets": {
+            "1x2": "H",
+            "btts": true,
+            "total_2_5": "over"
+          },
+          "forecast_targets": {
+            "1x2": {
+              "pick": "H",
+              "confidence": "medium",
+              "status": "provisional"
+            },
+            "btts": {
+              "pick": true,
+              "confidence": "low",
+              "status": "provisional"
+            },
+            "total_2_5": {
+              "pick": "over",
+              "confidence": "medium",
+              "status": "provisional"
+            }
+          },
+          "correct": {
+            "1x2": true,
+            "btts": true,
+            "total_2_5": true
+          },
+          "focus_target": "total_2_5",
+          "focus_correct": true
+        }
+      ]
+    }
+  ],
+  "aggregate": {
+    "1x2": {
+      "correct": 5,
+      "evaluated": 7,
+      "accuracy": 0.7142857142857143
+    },
+    "btts": {
+      "correct": 4,
+      "evaluated": 4,
+      "accuracy": 1.0
+    },
+    "total_2_5": {
+      "correct": 4,
+      "evaluated": 4,
+      "accuracy": 1.0
+    },
+    "focus": {
+      "correct": 5,
+      "evaluated": 6,
+      "accuracy": 0.8333333333333334
+    }
+  },
+  "notes": [
+    "Snapshot sembilan laga memuat empat fokus berurutan. Snapshot LaLiga menambah dua fokus tanpa urutan gabungan.",
+    "Target observasi tidak mendapat nilai. Satu fokus per laga merupakan bagian dari metrik target.",
+    "Hasil sesi ini belum mengukur akurasi jangka panjang atau kalibrasi probabilitas."
+  ]
+}
