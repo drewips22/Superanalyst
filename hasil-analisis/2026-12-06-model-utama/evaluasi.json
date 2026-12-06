@@ -1,0 +1,862 @@
+{
+  "schema_version": "superanalyst-matchday-evaluation-v1",
+  "matchday_wib": "2026-12-06",
+  "verified_at": "2026-12-06T15:59:31+07:00",
+  "model": "Model Utama",
+  "analysis_method": "qualitative_superanalyst_national_team_pilot_v1",
+  "resolution": "90 menit + injury time",
+  "sources": {
+    "lens": "https://www.rclens.fr/fr/compte-rendu-rclens-havreac-ligue1-20261205",
+    "monaco": "https://www.asmonaco.com/fr/pros/calendrier/as-monaco-angers-sco",
+    "paris": "https://parisfc.fr/equipe-pro/le-paris-fc-et-le-mans-se-neutralisent-0-0-j13/",
+    "paris_xi": "https://parisfc.fr/match-center/men/118498/2026-12-05/paris-fc-vs-le-mans-ligue-1-mcdonalds/",
+    "strasbourg": "https://www.ouest-france.fr/sport/football/resultats-matchs/match-lorient-strasbourg-1299-1146/",
+    "strasbourg_events": "https://www.deux-zero.com/ligue-1/fiche/edition/2026-2027/match/25234",
+    "strasbourg_xi": "https://www.skysports.com/football/strasbourg-vs-lorient/teams/557111",
+    "napoli": "https://www.legaseriea.it/serie-a/news/napoli-lecce-2026-2027-0-1-cronaca-risultato-gol",
+    "napoli_xi": "https://sscnapoli.it/news/match-report-napoli-lecce",
+    "brentford": "https://www.brentfordfc.com/en/news/match-reports-brentford-1-manchester-city-1-premier-league-05-12-2026-igor-thiago",
+    "city": "https://www.mancity.com/matchday/fixtures/mens/2026/premier-league/brentford-v-man-city-5-dec-2026",
+    "barcelona": "https://www.laliga.com/en-NL/match/temporada-2026-2027-laliga-ea-sports-fc-barcelona-rc-celta-15",
+    "forest": "https://www.skysports.com/football/n-forest-vs-brighton/report/559582",
+    "forest_club": "https://www.nottinghamforest.co.uk/news/2026/december/05/brighton-report/",
+    "over35": "https://statz.ai/es/h2h/barcelona-vs-celta/19732599/projections"
+  },
+  "forecast_provenance": {
+    "type": "transkripsi laporan pralaga dan pembacaan live",
+    "documents": {
+      "main": {
+        "document": "Superanalyst_7_Laga_2026-12-06.md",
+        "as_of": "2026-12-06T01:42:56+07:00",
+        "sha256": "f3de25af595b7af31fcdfad037f9e30010290a6af5c2f56105fce75fabbbd79d"
+      },
+      "barcelona": {
+        "document": "Superanalyst_Barcelona_Celta_2026-12-06.md",
+        "as_of": "2026-12-06T01:51:48+07:00",
+        "sha256": "e1474e21c4428c74c2925600e03bcdf72c6f93657523215c44c5ba7d1a07c4cb"
+      }
+    },
+    "notes": "Waktu cutoff dari dokumen asli. Hash SHA-256 dari salinan lokal kedua laporan. Ringkasan Over 3,5 berasal dari pesan lanjutan sebelum kickoff."
+  },
+  "metrics": {
+    "pre_match": {
+      "matches": 7,
+      "focus": {
+        "correct": 4,
+        "evaluated": 7,
+        "observations": 0,
+        "accuracy": 0.5714285714285714
+      },
+      "1x2": {
+        "correct": 2,
+        "evaluated": 6,
+        "observations": 1,
+        "accuracy": 0.3333333333333333
+      },
+      "btts": {
+        "correct": 2,
+        "evaluated": 5,
+        "observations": 2,
+        "accuracy": 0.4
+      },
+      "total_2_5": {
+        "correct": 3,
+        "evaluated": 6,
+        "observations": 1,
+        "accuracy": 0.5
+      },
+      "active_targets": {
+        "correct": 7,
+        "evaluated": 17,
+        "observations": 4,
+        "accuracy": 0.4117647058823529
+      },
+      "single_score_scenario": {
+        "correct": 0,
+        "evaluated": 7,
+        "observations": 0,
+        "accuracy": 0
+      }
+    },
+    "in_play": {
+      "matches": 1,
+      "focus": {
+        "correct": 1,
+        "evaluated": 1,
+        "observations": 0,
+        "accuracy": 1
+      },
+      "1x2": {
+        "correct": 0,
+        "evaluated": 0,
+        "observations": 1,
+        "accuracy": null
+      },
+      "btts": {
+        "correct": 0,
+        "evaluated": 0,
+        "observations": 1,
+        "accuracy": null
+      },
+      "total_2_5": {
+        "correct": 1,
+        "evaluated": 1,
+        "observations": 0,
+        "accuracy": 1
+      },
+      "active_targets": {
+        "correct": 1,
+        "evaluated": 1,
+        "observations": 2,
+        "accuracy": 1
+      },
+      "single_score_scenario": {
+        "correct": 0,
+        "evaluated": 0,
+        "observations": 1,
+        "accuracy": null
+      }
+    }
+  },
+  "matches": [
+    {
+      "match_id": "lens",
+      "fixture": "Lens vs Le Havre",
+      "home_team": "Lens",
+      "away_team": "Le Havre",
+      "competition": "Ligue 1",
+      "kickoff_at": "2026-12-06T02:45:00+07:00",
+      "phase": "pre_match",
+      "forecast_source_id": "main",
+      "result_90m": {
+        "home_goals": 0,
+        "away_goals": 1,
+        "scope": "90m",
+        "status": "completed",
+        "source_id": "lens",
+        "goals": [
+          "Vincent Sasso 10′"
+        ]
+      },
+      "actual_targets": {
+        "1x2": "A",
+        "btts": false,
+        "total_2_5": "under"
+      },
+      "forecast_targets": {
+        "1x2": {
+          "pick": "H",
+          "confidence": "relatively_strong",
+          "status": "provisional"
+        },
+        "btts": {
+          "pick": true,
+          "confidence": "low",
+          "status": "provisional"
+        },
+        "total_2_5": {
+          "pick": "over",
+          "confidence": "medium",
+          "status": "provisional"
+        }
+      },
+      "correct": {
+        "1x2": false,
+        "btts": false,
+        "total_2_5": false
+      },
+      "focus_target": "1x2",
+      "focus_correct": false,
+      "score_scenario": [
+        3,
+        1
+      ],
+      "score_scenario_correct": false
+    },
+    {
+      "match_id": "monaco",
+      "fixture": "Monaco vs Angers",
+      "home_team": "Monaco",
+      "away_team": "Angers",
+      "competition": "Ligue 1",
+      "kickoff_at": "2026-12-06T02:45:00+07:00",
+      "phase": "pre_match",
+      "forecast_source_id": "main",
+      "result_90m": {
+        "home_goals": 2,
+        "away_goals": 1,
+        "scope": "90m",
+        "status": "completed",
+        "source_id": "monaco",
+        "goals": [
+          "Amine El Ouazzani 6′",
+          "Matthis Abline 25′, 89′"
+        ]
+      },
+      "actual_targets": {
+        "1x2": "H",
+        "btts": true,
+        "total_2_5": "over"
+      },
+      "forecast_targets": {
+        "1x2": {
+          "pick": "H",
+          "confidence": "relatively_strong",
+          "status": "provisional"
+        },
+        "btts": {
+          "pick": false,
+          "confidence": "medium",
+          "status": "provisional"
+        },
+        "total_2_5": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        }
+      },
+      "correct": {
+        "1x2": true,
+        "btts": false,
+        "total_2_5": null
+      },
+      "focus_target": "1x2",
+      "focus_correct": true,
+      "score_scenario": [
+        2,
+        0
+      ],
+      "score_scenario_correct": false
+    },
+    {
+      "match_id": "paris",
+      "fixture": "Paris FC vs Le Mans",
+      "home_team": "Paris FC",
+      "away_team": "Le Mans",
+      "competition": "Ligue 1",
+      "kickoff_at": "2026-12-06T02:45:00+07:00",
+      "phase": "pre_match",
+      "forecast_source_id": "main",
+      "result_90m": {
+        "home_goals": 0,
+        "away_goals": 0,
+        "scope": "90m",
+        "status": "completed",
+        "source_id": "paris",
+        "goals": []
+      },
+      "actual_targets": {
+        "1x2": "D",
+        "btts": false,
+        "total_2_5": "under"
+      },
+      "forecast_targets": {
+        "1x2": {
+          "pick": "H",
+          "confidence": "relatively_strong",
+          "status": "provisional"
+        },
+        "btts": {
+          "pick": true,
+          "confidence": "low",
+          "status": "provisional"
+        },
+        "total_2_5": {
+          "pick": "over",
+          "confidence": "medium",
+          "status": "provisional"
+        }
+      },
+      "correct": {
+        "1x2": false,
+        "btts": false,
+        "total_2_5": false
+      },
+      "focus_target": "1x2",
+      "focus_correct": false,
+      "score_scenario": [
+        2,
+        1
+      ],
+      "score_scenario_correct": false
+    },
+    {
+      "match_id": "strasbourg",
+      "fixture": "Strasbourg vs Lorient",
+      "home_team": "Strasbourg",
+      "away_team": "Lorient",
+      "competition": "Ligue 1",
+      "kickoff_at": "2026-12-06T02:45:00+07:00",
+      "phase": "pre_match",
+      "forecast_source_id": "main",
+      "result_90m": {
+        "home_goals": 0,
+        "away_goals": 2,
+        "scope": "90m",
+        "status": "completed",
+        "source_id": "strasbourg",
+        "goals": [
+          "Mamadou Koné 49′, 58′"
+        ]
+      },
+      "actual_targets": {
+        "1x2": "A",
+        "btts": false,
+        "total_2_5": "under"
+      },
+      "forecast_targets": {
+        "1x2": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        },
+        "btts": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        },
+        "total_2_5": {
+          "pick": "under",
+          "confidence": "medium",
+          "status": "provisional"
+        }
+      },
+      "correct": {
+        "1x2": null,
+        "btts": null,
+        "total_2_5": true
+      },
+      "focus_target": "total_2_5",
+      "focus_correct": true,
+      "score_scenario": [
+        1,
+        1
+      ],
+      "score_scenario_correct": false
+    },
+    {
+      "match_id": "napoli",
+      "fixture": "Napoli vs Lecce",
+      "home_team": "Napoli",
+      "away_team": "Lecce",
+      "competition": "Serie A",
+      "kickoff_at": "2026-12-06T02:45:00+07:00",
+      "phase": "pre_match",
+      "forecast_source_id": "main",
+      "result_90m": {
+        "home_goals": 0,
+        "away_goals": 1,
+        "scope": "90m",
+        "status": "completed",
+        "source_id": "napoli",
+        "goals": [
+          "Willem Geubbels 10′"
+        ]
+      },
+      "actual_targets": {
+        "1x2": "A",
+        "btts": false,
+        "total_2_5": "under"
+      },
+      "forecast_targets": {
+        "1x2": {
+          "pick": "H",
+          "confidence": "relatively_strong",
+          "status": "provisional"
+        },
+        "btts": {
+          "pick": false,
+          "confidence": "medium",
+          "status": "provisional"
+        },
+        "total_2_5": {
+          "pick": "under",
+          "confidence": "low",
+          "status": "provisional"
+        }
+      },
+      "correct": {
+        "1x2": false,
+        "btts": true,
+        "total_2_5": true
+      },
+      "focus_target": "1x2",
+      "focus_correct": false,
+      "score_scenario": [
+        2,
+        0
+      ],
+      "score_scenario_correct": false
+    },
+    {
+      "match_id": "brentford",
+      "fixture": "Brentford vs Manchester City",
+      "home_team": "Brentford",
+      "away_team": "Manchester City",
+      "competition": "Premier League",
+      "kickoff_at": "2026-12-06T03:00:00+07:00",
+      "phase": "pre_match",
+      "forecast_source_id": "main",
+      "result_90m": {
+        "home_goals": 1,
+        "away_goals": 1,
+        "scope": "90m",
+        "status": "completed",
+        "source_id": "brentford",
+        "goals": [
+          "Erling Haaland 45′ (penalti)",
+          "Igor Thiago 89′"
+        ]
+      },
+      "actual_targets": {
+        "1x2": "D",
+        "btts": true,
+        "total_2_5": "under"
+      },
+      "forecast_targets": {
+        "1x2": {
+          "pick": "A",
+          "confidence": "low",
+          "status": "provisional"
+        },
+        "btts": {
+          "pick": true,
+          "confidence": "medium",
+          "status": "provisional"
+        },
+        "total_2_5": {
+          "pick": "over",
+          "confidence": "low",
+          "status": "provisional"
+        }
+      },
+      "correct": {
+        "1x2": false,
+        "btts": true,
+        "total_2_5": false
+      },
+      "focus_target": "btts",
+      "focus_correct": true,
+      "score_scenario": [
+        1,
+        2
+      ],
+      "score_scenario_correct": false
+    },
+    {
+      "match_id": "barcelona",
+      "fixture": "Barcelona vs Celta Vigo",
+      "home_team": "Barcelona",
+      "away_team": "Celta Vigo",
+      "competition": "LaLiga",
+      "kickoff_at": "2026-12-06T03:00:00+07:00",
+      "phase": "pre_match",
+      "forecast_source_id": "barcelona",
+      "result_90m": {
+        "home_goals": 4,
+        "away_goals": 1,
+        "scope": "90m",
+        "status": "completed",
+        "source_id": "barcelona",
+        "goals": [
+          "Gavi 42′",
+          "Anthony Gordon 57′",
+          "Raphinha 68′, 81′",
+          "Williot Swedberg 89′"
+        ]
+      },
+      "actual_targets": {
+        "1x2": "H",
+        "btts": true,
+        "total_2_5": "over"
+      },
+      "forecast_targets": {
+        "1x2": {
+          "pick": "H",
+          "confidence": "relatively_strong",
+          "status": "provisional"
+        },
+        "btts": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        },
+        "total_2_5": {
+          "pick": "over",
+          "confidence": "medium",
+          "status": "provisional"
+        }
+      },
+      "correct": {
+        "1x2": true,
+        "btts": null,
+        "total_2_5": true
+      },
+      "focus_target": "1x2",
+      "focus_correct": true,
+      "score_scenario": [
+        3,
+        0
+      ],
+      "score_scenario_correct": false
+    },
+    {
+      "match_id": "forest",
+      "fixture": "Nottingham Forest vs Brighton",
+      "home_team": "Nottingham Forest",
+      "away_team": "Brighton",
+      "competition": "Premier League",
+      "kickoff_at": "2026-12-06T00:30:00+07:00",
+      "phase": "in_play",
+      "forecast_source_id": "main",
+      "live_state": {
+        "minute": 46,
+        "score": [
+          0,
+          0
+        ]
+      },
+      "live_score_scenarios": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "result_90m": {
+        "home_goals": 0,
+        "away_goals": 0,
+        "scope": "90m",
+        "status": "completed",
+        "source_id": "forest",
+        "goals": []
+      },
+      "actual_targets": {
+        "1x2": "D",
+        "btts": false,
+        "total_2_5": "under"
+      },
+      "forecast_targets": {
+        "1x2": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        },
+        "btts": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        },
+        "total_2_5": {
+          "pick": "under",
+          "confidence": "medium",
+          "status": "provisional"
+        }
+      },
+      "correct": {
+        "1x2": null,
+        "btts": null,
+        "total_2_5": true
+      },
+      "focus_target": "total_2_5",
+      "focus_correct": true,
+      "score_scenario": null,
+      "score_scenario_correct": null
+    }
+  ],
+  "supplemental": {
+    "barcelona_over_3_5": {
+      "match_id": "barcelona",
+      "phase": "pre_match",
+      "forecast_source": "follow-up dalam percakapan",
+      "probability_approx": 0.5,
+      "external_comparator_probability": 0.52,
+      "external_comparator_source_id": "over35",
+      "actual_total_90m": 5,
+      "occurred": true,
+      "included_in_model_utama_metrics": false
+    },
+    "scorers": {
+      "method": "baseline Poisson xG per menit, bersyarat pada starter dan asumsi menit",
+      "candidate_count": 16,
+      "candidates_scoring": 4,
+      "rows": [
+        {
+          "match_id": "lens",
+          "player": "Florian Thauvin",
+          "rank": "utama",
+          "probability_pct_if_starter": [
+            30,
+            35
+          ],
+          "assumed_minutes": [
+            75,
+            90
+          ],
+          "actual_starter": true,
+          "actual_goals": 0,
+          "source_id": "lens"
+        },
+        {
+          "match_id": "lens",
+          "player": "Abdallah Sima",
+          "rank": "alternatif",
+          "probability_pct_if_starter": [
+            23,
+            29
+          ],
+          "assumed_minutes": [
+            65,
+            85
+          ],
+          "actual_starter": true,
+          "actual_goals": 0,
+          "source_id": "lens"
+        },
+        {
+          "match_id": "monaco",
+          "player": "Folarin Balogun",
+          "rank": "utama",
+          "probability_pct_if_starter": [
+            25,
+            32
+          ],
+          "assumed_minutes": [
+            60,
+            80
+          ],
+          "actual_starter": true,
+          "actual_goals": 0,
+          "source_id": "monaco"
+        },
+        {
+          "match_id": "monaco",
+          "player": "Matthis Abline",
+          "rank": "alternatif",
+          "probability_pct_if_starter": [
+            23,
+            29
+          ],
+          "assumed_minutes": [
+            65,
+            85
+          ],
+          "actual_starter": true,
+          "actual_goals": 2,
+          "source_id": "monaco"
+        },
+        {
+          "match_id": "paris",
+          "player": "Lassine Sinayoko",
+          "rank": "utama",
+          "probability_pct_if_starter": [
+            42,
+            48
+          ],
+          "assumed_minutes": [
+            75,
+            90
+          ],
+          "actual_starter": true,
+          "actual_goals": 0,
+          "source_id": "paris_xi"
+        },
+        {
+          "match_id": "paris",
+          "player": "Louis Mafouta",
+          "rank": "alternatif",
+          "probability_pct_if_starter": [
+            41,
+            47
+          ],
+          "assumed_minutes": [
+            75,
+            90
+          ],
+          "actual_starter": true,
+          "actual_goals": 0,
+          "source_id": "paris_xi"
+        },
+        {
+          "match_id": "strasbourg",
+          "player": "Conrad Harder",
+          "rank": "utama",
+          "probability_pct_if_starter": [
+            27,
+            32
+          ],
+          "assumed_minutes": [
+            65,
+            80
+          ],
+          "actual_starter": true,
+          "actual_goals": 0,
+          "source_id": "strasbourg_xi"
+        },
+        {
+          "match_id": "strasbourg",
+          "player": "Gessime Yassine",
+          "rank": "alternatif",
+          "probability_pct_if_starter": [
+            19,
+            22
+          ],
+          "assumed_minutes": [
+            75,
+            90
+          ],
+          "actual_starter": true,
+          "actual_goals": 0,
+          "source_id": "strasbourg_xi"
+        },
+        {
+          "match_id": "napoli",
+          "player": "Rasmus Højlund",
+          "rank": "utama",
+          "probability_pct_if_starter": [
+            23,
+            28
+          ],
+          "assumed_minutes": [
+            70,
+            85
+          ],
+          "actual_starter": true,
+          "actual_goals": 0,
+          "source_id": "napoli_xi"
+        },
+        {
+          "match_id": "napoli",
+          "player": "Scott McTominay",
+          "rank": "alternatif",
+          "probability_pct_if_starter": [
+            23,
+            26
+          ],
+          "assumed_minutes": [
+            75,
+            90
+          ],
+          "actual_starter": true,
+          "actual_goals": 0,
+          "source_id": "napoli_xi"
+        },
+        {
+          "match_id": "brentford",
+          "player": "Erling Haaland",
+          "rank": "utama",
+          "probability_pct_if_starter": [
+            45,
+            49
+          ],
+          "assumed_minutes": [
+            80,
+            90
+          ],
+          "actual_starter": true,
+          "actual_goals": 1,
+          "source_id": "city"
+        },
+        {
+          "match_id": "brentford",
+          "player": "Igor Thiago",
+          "rank": "alternatif",
+          "probability_pct_if_starter": [
+            27,
+            34
+          ],
+          "assumed_minutes": [
+            65,
+            85
+          ],
+          "actual_starter": true,
+          "actual_goals": 1,
+          "source_id": "brentford"
+        },
+        {
+          "match_id": "barcelona",
+          "player": "Raphinha",
+          "rank": "utama",
+          "probability_pct_if_starter": [
+            61,
+            68
+          ],
+          "assumed_minutes": [
+            75,
+            90
+          ],
+          "actual_starter": false,
+          "actual_goals": 2,
+          "source_id": "barcelona"
+        },
+        {
+          "match_id": "barcelona",
+          "player": "Karim Adeyemi",
+          "rank": "alternatif",
+          "probability_pct_if_starter": [
+            42,
+            50
+          ],
+          "assumed_minutes": [
+            60,
+            75
+          ],
+          "actual_starter": true,
+          "actual_goals": 0,
+          "source_id": "barcelona"
+        },
+        {
+          "match_id": "barcelona",
+          "player": "Fermín López",
+          "rank": "alternatif",
+          "probability_pct_if_starter": [
+            28,
+            33
+          ],
+          "assumed_minutes": [
+            65,
+            80
+          ],
+          "actual_starter": true,
+          "actual_goals": 0,
+          "source_id": "barcelona"
+        },
+        {
+          "match_id": "barcelona",
+          "player": "Pablo Durán",
+          "rank": "alternatif",
+          "probability_pct_if_starter": [
+            29,
+            34
+          ],
+          "assumed_minutes": [
+            60,
+            75
+          ],
+          "actual_starter": true,
+          "actual_goals": 0,
+          "source_id": "barcelona"
+        }
+      ],
+      "in_play_watchlist": [
+        {
+          "match_id": "forest",
+          "player": "Morgan Gibbs-White",
+          "actual_goals_after_minute_46": 0
+        },
+        {
+          "match_id": "forest",
+          "player": "Georginio Rutter",
+          "actual_goals_after_minute_46": 0
+        }
+      ]
+    }
+  }
+}
