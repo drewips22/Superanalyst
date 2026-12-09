@@ -1,0 +1,444 @@
+{
+  "schema_version": "superanalyst-matchday-evaluation-v1",
+  "competition": "UEFA Champions League 2026/27",
+  "matchday": 6,
+  "uefa_date": "2026-12-08",
+  "matchday_wib": "2026-12-09",
+  "verified_at": "2026-12-09T16:51:52+07:00",
+  "model": "Model Utama",
+  "analysis_method": "qualitative_superanalyst_national_team_pilot_v1",
+  "resolution": "90 menit + injury time",
+  "sources": {
+    "uefa": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures/",
+    "cbs_sports": "https://www.cbssports.com/soccer/champions-league/schedule/20261208/"
+  },
+  "forecast_provenance": {
+    "type": "snapshot prospektif prapertandingan",
+    "document": "Superanalyst_UCL_MD6_09_Desember_2026_Snapshot.json",
+    "snapshot_id": "54fa8c5ba6d24dc7b8e7961cb16d5d71",
+    "as_of": "2026-12-08T03:46:23.254159+07:00",
+    "recorded_at": "2026-12-07T20:46:23.342464+00:00",
+    "journal_sha256": "0cb482e195d9acffbd16db6dc177a3201d4a8c60f287273450a5e7cd5934ac00",
+    "file_sha256": "7966f49e5299f45c156281600efd28c4cfc7baed4c67d63972e4011fb2360113"
+  },
+  "metrics": {
+    "pre_match": {
+      "matches": 9,
+      "1x2": {
+        "correct": 3,
+        "evaluated": 6,
+        "predicted": 6,
+        "accuracy": 0.5,
+        "considered": 9,
+        "observations": 3,
+        "unresolved": 0
+      },
+      "btts": {
+        "correct": 5,
+        "evaluated": 5,
+        "predicted": 5,
+        "accuracy": 1.0,
+        "considered": 9,
+        "observations": 4,
+        "unresolved": 0
+      },
+      "total_2_5": {
+        "correct": 3,
+        "evaluated": 5,
+        "predicted": 5,
+        "accuracy": 0.6,
+        "considered": 9,
+        "observations": 4,
+        "unresolved": 0
+      },
+      "focus": {
+        "correct": 5,
+        "evaluated": 9,
+        "observations": 0,
+        "accuracy": 0.5555555555555556
+      },
+      "relatively_strong_focus": {
+        "correct": 2,
+        "evaluated": 4,
+        "observations": 0,
+        "accuracy": 0.5
+      },
+      "active_targets": {
+        "correct": 11,
+        "evaluated": 16,
+        "observations": 11,
+        "accuracy": 0.6875
+      },
+      "single_score_scenario": {
+        "correct": 1,
+        "evaluated": 9,
+        "observations": 0,
+        "accuracy": 0.1111111111111111
+      }
+    }
+  },
+  "focus_order": [
+    "6106241",
+    "6106329",
+    "6106292",
+    "6106262",
+    "6106275",
+    "6106282",
+    "6106419",
+    "6106319",
+    "6106403"
+  ],
+  "matches": [
+    {
+      "match_id": "6106419",
+      "match": "Viking vs Feyenoord",
+      "kickoff_at": "2026-12-09T00:45:00+07:00",
+      "actual": {
+        "home_goals": 3,
+        "away_goals": 2,
+        "1x2": "H",
+        "btts": true,
+        "total_2_5": "over"
+      },
+      "targets": {
+        "1x2": {
+          "pick": "H",
+          "confidence": "medium",
+          "status": "provisional",
+          "correct": true
+        },
+        "btts": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi",
+          "correct": null
+        },
+        "total_2_5": {
+          "pick": "over",
+          "confidence": "medium",
+          "status": "provisional",
+          "correct": true
+        }
+      },
+      "focus_target": "1x2",
+      "focus_correct": true,
+      "score_scenario": [
+        2,
+        1
+      ],
+      "score_scenario_correct": false
+    },
+    {
+      "match_id": "6106329",
+      "match": "Villarreal vs Sabah FK",
+      "kickoff_at": "2026-12-09T00:45:00+07:00",
+      "actual": {
+        "home_goals": 4,
+        "away_goals": 2,
+        "1x2": "H",
+        "btts": true,
+        "total_2_5": "over"
+      },
+      "targets": {
+        "1x2": {
+          "pick": "H",
+          "confidence": "relatively_strong",
+          "status": "provisional",
+          "correct": true
+        },
+        "btts": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi",
+          "correct": null
+        },
+        "total_2_5": {
+          "pick": "over",
+          "confidence": "medium",
+          "status": "provisional",
+          "correct": true
+        }
+      },
+      "focus_target": "1x2",
+      "focus_correct": true,
+      "score_scenario": [
+        3,
+        0
+      ],
+      "score_scenario_correct": false
+    },
+    {
+      "match_id": "6106403",
+      "match": "AEK Athens vs Galatasaray",
+      "kickoff_at": "2026-12-09T03:00:00+07:00",
+      "actual": {
+        "home_goals": 3,
+        "away_goals": 3,
+        "1x2": "D",
+        "btts": true,
+        "total_2_5": "over"
+      },
+      "targets": {
+        "1x2": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi",
+          "correct": null
+        },
+        "btts": {
+          "pick": true,
+          "confidence": "low",
+          "status": "provisional",
+          "correct": true
+        },
+        "total_2_5": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi",
+          "correct": null
+        }
+      },
+      "focus_target": "btts",
+      "focus_correct": true,
+      "score_scenario": [
+        1,
+        1
+      ],
+      "score_scenario_correct": false
+    },
+    {
+      "match_id": "6106275",
+      "match": "Roma vs Sporting CP",
+      "kickoff_at": "2026-12-09T03:00:00+07:00",
+      "actual": {
+        "home_goals": 0,
+        "away_goals": 0,
+        "1x2": "D",
+        "btts": false,
+        "total_2_5": "under"
+      },
+      "targets": {
+        "1x2": {
+          "pick": "H",
+          "confidence": "medium",
+          "status": "provisional",
+          "correct": false
+        },
+        "btts": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi",
+          "correct": null
+        },
+        "total_2_5": {
+          "pick": "over",
+          "confidence": "low",
+          "status": "provisional",
+          "correct": false
+        }
+      },
+      "focus_target": "1x2",
+      "focus_correct": false,
+      "score_scenario": [
+        2,
+        1
+      ],
+      "score_scenario_correct": false
+    },
+    {
+      "match_id": "6106282",
+      "match": "Aston Villa vs Paris Saint-Germain",
+      "kickoff_at": "2026-12-09T03:00:00+07:00",
+      "actual": {
+        "home_goals": 1,
+        "away_goals": 1,
+        "1x2": "D",
+        "btts": true,
+        "total_2_5": "under"
+      },
+      "targets": {
+        "1x2": {
+          "pick": "A",
+          "confidence": "medium",
+          "status": "provisional",
+          "correct": false
+        },
+        "btts": {
+          "pick": true,
+          "confidence": "medium",
+          "status": "provisional",
+          "correct": true
+        },
+        "total_2_5": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi",
+          "correct": null
+        }
+      },
+      "focus_target": "1x2",
+      "focus_correct": false,
+      "score_scenario": [
+        1,
+        2
+      ],
+      "score_scenario_correct": false
+    },
+    {
+      "match_id": "6106262",
+      "match": "Barcelona vs Manchester City",
+      "kickoff_at": "2026-12-09T03:00:00+07:00",
+      "actual": {
+        "home_goals": 2,
+        "away_goals": 1,
+        "1x2": "H",
+        "btts": true,
+        "total_2_5": "over"
+      },
+      "targets": {
+        "1x2": {
+          "pick": "H",
+          "confidence": "medium",
+          "status": "provisional",
+          "correct": true
+        },
+        "btts": {
+          "pick": true,
+          "confidence": "medium",
+          "status": "provisional",
+          "correct": true
+        },
+        "total_2_5": {
+          "pick": "over",
+          "confidence": "relatively_strong",
+          "status": "provisional",
+          "correct": true
+        }
+      },
+      "focus_target": "total_2_5",
+      "focus_correct": true,
+      "score_scenario": [
+        2,
+        1
+      ],
+      "score_scenario_correct": true
+    },
+    {
+      "match_id": "6106241",
+      "match": "Bayern München vs Slavia Prague",
+      "kickoff_at": "2026-12-09T03:00:00+07:00",
+      "actual": {
+        "home_goals": 3,
+        "away_goals": 5,
+        "1x2": "A",
+        "btts": true,
+        "total_2_5": "over"
+      },
+      "targets": {
+        "1x2": {
+          "pick": "H",
+          "confidence": "relatively_strong",
+          "status": "provisional",
+          "correct": false
+        },
+        "btts": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi",
+          "correct": null
+        },
+        "total_2_5": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi",
+          "correct": null
+        }
+      },
+      "focus_target": "1x2",
+      "focus_correct": false,
+      "score_scenario": [
+        2,
+        0
+      ],
+      "score_scenario_correct": false
+    },
+    {
+      "match_id": "6106292",
+      "match": "Manchester United vs RB Leipzig",
+      "kickoff_at": "2026-12-09T03:00:00+07:00",
+      "actual": {
+        "home_goals": 1,
+        "away_goals": 1,
+        "1x2": "D",
+        "btts": true,
+        "total_2_5": "under"
+      },
+      "targets": {
+        "1x2": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi",
+          "correct": null
+        },
+        "btts": {
+          "pick": true,
+          "confidence": "medium",
+          "status": "provisional",
+          "correct": true
+        },
+        "total_2_5": {
+          "pick": "over",
+          "confidence": "relatively_strong",
+          "status": "provisional",
+          "correct": false
+        }
+      },
+      "focus_target": "total_2_5",
+      "focus_correct": false,
+      "score_scenario": [
+        2,
+        2
+      ],
+      "score_scenario_correct": false
+    },
+    {
+      "match_id": "6106319",
+      "match": "Napoli vs Club Brugge",
+      "kickoff_at": "2026-12-09T03:00:00+07:00",
+      "actual": {
+        "home_goals": 2,
+        "away_goals": 1,
+        "1x2": "H",
+        "btts": true,
+        "total_2_5": "over"
+      },
+      "targets": {
+        "1x2": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi",
+          "correct": null
+        },
+        "btts": {
+          "pick": true,
+          "confidence": "low",
+          "status": "provisional",
+          "correct": true
+        },
+        "total_2_5": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi",
+          "correct": null
+        }
+      },
+      "focus_target": "btts",
+      "focus_correct": true,
+      "score_scenario": [
+        1,
+        1
+      ],
+      "score_scenario_correct": false
+    }
+  ]
+}
