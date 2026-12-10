@@ -1,0 +1,1678 @@
+{
+  "schema_version": "superanalyst-matchday-evaluation-v1",
+  "competitions": {
+    "UEL": {
+      "name": "UEFA Europa League 2026/27",
+      "matchday": 6
+    },
+    "UECL": {
+      "name": "UEFA Conference League 2026/27",
+      "matchday": 5
+    }
+  },
+  "uefa_date": "2026-12-10",
+  "matchday_wib": "2026-12-11",
+  "verified_at": "2026-12-11T05:53:32+07:00",
+  "model": "Model Utama",
+  "analysis_method": "qualitative_superanalyst_national_team_pilot_v1",
+  "resolution": "90 menit + injury time",
+  "sources": {
+    "UEFA": [
+      "https://www.uefa.com/uefaeuropaleague/news/02a8-2174cafa5bb6-82bbc20c9b92-1000--2026-27-europa-league-all-the-league-phase-fixtures-and-results/",
+      "https://www.uefa.com/uefaconferenceleague/news/02a8-2174cb200f25-b94693ddff4e-1000--2026-27-conference-league-all-league-phase-fixtures/"
+    ],
+    "FotMob": "https://www.fotmob.com/"
+  },
+  "forecast_provenance": {
+    "type": "snapshot prospektif prapertandingan",
+    "document": "Superanalyst_UEL_Conference_11_Des_2026_Snapshot.json",
+    "snapshot_id": "147ca23580504b83a22f8e4dcf9d676e",
+    "as_of": "2026-12-10T17:31:52.838801+00:00",
+    "recorded_at": "2026-12-10T17:31:52.842511+00:00",
+    "journal_sha256": "7e765a7563960e828cf1947d3d6906ae1e0b368eff32cd21ca3620e5743afc77",
+    "file_sha256": "7e7e65cff08f5a57e347c816701726adb5da4deadedeff3c1b0044e5ce56e173"
+  },
+  "excluded": [
+    {
+      "match_id": "2050390",
+      "match": "Kairat Almaty vs Universitatea Craiova",
+      "result_90m": [
+        0,
+        3
+      ],
+      "reason": "Kickoff sebelum snapshot dibuat.",
+      "source": "https://www.uefa.com/uefaconferenceleague/news/02a8-2174cb200f25-b94693ddff4e-1000--2026-27-conference-league-all-league-phase-fixtures/"
+    }
+  ],
+  "metrics": {
+    "pre_match": {
+      "matches": 35,
+      "1x2": {
+        "correct": 18,
+        "evaluated": 27,
+        "observations": 8,
+        "accuracy": 0.6666666666666666
+      },
+      "btts": {
+        "correct": 7,
+        "evaluated": 9,
+        "observations": 26,
+        "accuracy": 0.7777777777777778
+      },
+      "total_2_5": {
+        "correct": 8,
+        "evaluated": 12,
+        "observations": 23,
+        "accuracy": 0.6666666666666666
+      },
+      "focus": {
+        "correct": 21,
+        "evaluated": 30,
+        "observations": 5,
+        "accuracy": 0.7
+      },
+      "relatively_strong_focus": {
+        "correct": 5,
+        "evaluated": 6,
+        "observations": 0,
+        "accuracy": 0.8333333333333334
+      },
+      "active_targets": {
+        "correct": 33,
+        "evaluated": 48,
+        "observations": 57,
+        "accuracy": 0.6875
+      },
+      "single_score_scenario": {
+        "correct": 4,
+        "evaluated": 30,
+        "observations": 5,
+        "accuracy": 0.13333333333333333
+      }
+    },
+    "by_competition": {
+      "UEL": {
+        "matches": 18,
+        "1x2": {
+          "correct": 9,
+          "evaluated": 15,
+          "observations": 3,
+          "accuracy": 0.6
+        },
+        "btts": {
+          "correct": 4,
+          "evaluated": 5,
+          "observations": 13,
+          "accuracy": 0.8
+        },
+        "total_2_5": {
+          "correct": 6,
+          "evaluated": 9,
+          "observations": 9,
+          "accuracy": 0.6666666666666666
+        },
+        "focus": {
+          "correct": 11,
+          "evaluated": 17,
+          "observations": 1,
+          "accuracy": 0.6470588235294118
+        },
+        "relatively_strong_focus": {
+          "correct": 3,
+          "evaluated": 4,
+          "observations": 0,
+          "accuracy": 0.75
+        },
+        "active_targets": {
+          "correct": 19,
+          "evaluated": 29,
+          "observations": 25,
+          "accuracy": 0.6551724137931034
+        },
+        "single_score_scenario": {
+          "correct": 1,
+          "evaluated": 17,
+          "observations": 1,
+          "accuracy": 0.058823529411764705
+        }
+      },
+      "UECL": {
+        "matches": 17,
+        "1x2": {
+          "correct": 9,
+          "evaluated": 12,
+          "observations": 5,
+          "accuracy": 0.75
+        },
+        "btts": {
+          "correct": 3,
+          "evaluated": 4,
+          "observations": 13,
+          "accuracy": 0.75
+        },
+        "total_2_5": {
+          "correct": 2,
+          "evaluated": 3,
+          "observations": 14,
+          "accuracy": 0.6666666666666666
+        },
+        "focus": {
+          "correct": 10,
+          "evaluated": 13,
+          "observations": 4,
+          "accuracy": 0.7692307692307693
+        },
+        "relatively_strong_focus": {
+          "correct": 2,
+          "evaluated": 2,
+          "observations": 0,
+          "accuracy": 1.0
+        },
+        "active_targets": {
+          "correct": 14,
+          "evaluated": 19,
+          "observations": 32,
+          "accuracy": 0.7368421052631579
+        },
+        "single_score_scenario": {
+          "correct": 3,
+          "evaluated": 13,
+          "observations": 4,
+          "accuracy": 0.23076923076923078
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "match_id": "2050151",
+      "competition": "UEL",
+      "home_team": "AZ Alkmaar",
+      "away_team": "Sturm Graz",
+      "kickoff_in_snapshot": "2026-12-11T00:45:00+07:00",
+      "result_90m": [
+        1,
+        0
+      ],
+      "score_scenario": [
+        2,
+        1
+      ],
+      "score_scenario_correct": false,
+      "targets": {
+        "1x2": {
+          "pick": "H",
+          "confidence": "relatively_strong",
+          "status": "analisis_layak"
+        },
+        "btts": {
+          "pick": true,
+          "confidence": "medium",
+          "status": "analisis_layak"
+        },
+        "total_2_5": {
+          "pick": "over",
+          "confidence": "medium",
+          "status": "analisis_layak"
+        }
+      },
+      "correct": {
+        "1x2": true,
+        "btts": false,
+        "total_2_5": false
+      },
+      "focus_target": "1x2",
+      "focus_correct": true,
+      "focus_confidence": "relatively_strong",
+      "uefa_url": "https://www.uefa.com/uefaeuropaleague/match/2050151--az-alkmaar-vs-sturm-graz/",
+      "fotmob_url": "https://www.fotmob.com/matches/sturm-graz-vs-az-alkmaar/3dzxgz"
+    },
+    {
+      "match_id": "2050164",
+      "competition": "UEL",
+      "home_team": "Ararat-Armenia",
+      "away_team": "N.E.C. Nijmegen",
+      "kickoff_in_snapshot": "2026-12-11T00:45:00+07:00",
+      "result_90m": [
+        2,
+        3
+      ],
+      "score_scenario": [
+        1,
+        2
+      ],
+      "score_scenario_correct": false,
+      "targets": {
+        "1x2": {
+          "pick": "A",
+          "confidence": "medium",
+          "status": "provisional"
+        },
+        "btts": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        },
+        "total_2_5": {
+          "pick": "over",
+          "confidence": "medium",
+          "status": "provisional"
+        }
+      },
+      "correct": {
+        "1x2": true,
+        "btts": null,
+        "total_2_5": true
+      },
+      "focus_target": "1x2",
+      "focus_correct": true,
+      "focus_confidence": "medium",
+      "uefa_url": "https://www.uefa.com/uefaeuropaleague/match/2050164--ararat-armenia-vs-n-e-c/",
+      "fotmob_url": "https://www.fotmob.com/matches/nec-nijmegen-vs-ararat-armenia/4vov28l4"
+    },
+    {
+      "match_id": "2050162",
+      "competition": "UEL",
+      "home_team": "Hapoel Beer-Sheva",
+      "away_team": "Juventus",
+      "kickoff_in_snapshot": "2026-12-11T00:45:00+07:00",
+      "result_90m": [
+        1,
+        5
+      ],
+      "score_scenario": [
+        0,
+        3
+      ],
+      "score_scenario_correct": false,
+      "targets": {
+        "1x2": {
+          "pick": "A",
+          "confidence": "relatively_strong",
+          "status": "analisis_layak"
+        },
+        "btts": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        },
+        "total_2_5": {
+          "pick": "over",
+          "confidence": "medium",
+          "status": "analisis_layak"
+        }
+      },
+      "correct": {
+        "1x2": true,
+        "btts": null,
+        "total_2_5": true
+      },
+      "focus_target": "1x2",
+      "focus_correct": true,
+      "focus_confidence": "relatively_strong",
+      "uefa_url": "https://www.uefa.com/uefaeuropaleague/match/2050162--h-beer-sheva-vs-juventus/",
+      "fotmob_url": "https://www.fotmob.com/matches/hapoel-beer-sheva-vs-juventus/36trhd"
+    },
+    {
+      "match_id": "2050160",
+      "competition": "UEL",
+      "home_team": "Jagiellonia",
+      "away_team": "Crystal Palace",
+      "kickoff_in_snapshot": "2026-12-11T00:45:00+07:00",
+      "result_90m": [
+        2,
+        2
+      ],
+      "score_scenario": [
+        2,
+        2
+      ],
+      "score_scenario_correct": true,
+      "targets": {
+        "1x2": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        },
+        "btts": {
+          "pick": true,
+          "confidence": "medium",
+          "status": "provisional"
+        },
+        "total_2_5": {
+          "pick": "over",
+          "confidence": "medium",
+          "status": "provisional"
+        }
+      },
+      "correct": {
+        "1x2": null,
+        "btts": true,
+        "total_2_5": true
+      },
+      "focus_target": "btts",
+      "focus_correct": true,
+      "focus_confidence": "medium",
+      "uefa_url": "https://www.uefa.com/uefaeuropaleague/match/2050160--jagiellonia-vs-crystal-palace/",
+      "fotmob_url": "https://www.fotmob.com/matches/jagiellonia-biaystok-vs-crystal-palace/15c8la"
+    },
+    {
+      "match_id": "2050153",
+      "competition": "UEL",
+      "home_team": "Marseille",
+      "away_team": "Celta",
+      "kickoff_in_snapshot": "2026-12-11T00:45:00+07:00",
+      "result_90m": [
+        1,
+        1
+      ],
+      "score_scenario": [
+        1,
+        0
+      ],
+      "score_scenario_correct": false,
+      "targets": {
+        "1x2": {
+          "pick": "H",
+          "confidence": "medium",
+          "status": "analisis_layak"
+        },
+        "btts": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        },
+        "total_2_5": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        }
+      },
+      "correct": {
+        "1x2": false,
+        "btts": null,
+        "total_2_5": null
+      },
+      "focus_target": "1x2",
+      "focus_correct": false,
+      "focus_confidence": "medium",
+      "uefa_url": "https://www.uefa.com/uefaeuropaleague/match/2050153--marseille-vs-celta/",
+      "fotmob_url": "https://www.fotmob.com/matches/marseille-vs-celta-vigo/2tx08b"
+    },
+    {
+      "match_id": "2050161",
+      "competition": "UEL",
+      "home_team": "Omonia",
+      "away_team": "Celtic",
+      "kickoff_in_snapshot": "2026-12-11T00:45:00+07:00",
+      "result_90m": [
+        2,
+        3
+      ],
+      "score_scenario": [
+        1,
+        2
+      ],
+      "score_scenario_correct": false,
+      "targets": {
+        "1x2": {
+          "pick": "A",
+          "confidence": "medium",
+          "status": "provisional"
+        },
+        "btts": {
+          "pick": true,
+          "confidence": "medium",
+          "status": "provisional"
+        },
+        "total_2_5": {
+          "pick": "over",
+          "confidence": "medium",
+          "status": "provisional"
+        }
+      },
+      "correct": {
+        "1x2": true,
+        "btts": true,
+        "total_2_5": true
+      },
+      "focus_target": "total_2_5",
+      "focus_correct": true,
+      "focus_confidence": "medium",
+      "uefa_url": "https://www.uefa.com/uefaeuropaleague/match/2050161--omonia-vs-celtic/",
+      "fotmob_url": "https://www.fotmob.com/matches/omonia-nicosia-vs-celtic/2o4oem"
+    },
+    {
+      "match_id": "2050156",
+      "competition": "UEL",
+      "home_team": "Anderlecht",
+      "away_team": "Hoffenheim",
+      "kickoff_in_snapshot": "2026-12-11T00:45:00+07:00",
+      "result_90m": [
+        1,
+        4
+      ],
+      "score_scenario": [
+        2,
+        1
+      ],
+      "score_scenario_correct": false,
+      "targets": {
+        "1x2": {
+          "pick": "H",
+          "confidence": "medium",
+          "status": "provisional"
+        },
+        "btts": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        },
+        "total_2_5": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        }
+      },
+      "correct": {
+        "1x2": false,
+        "btts": null,
+        "total_2_5": null
+      },
+      "focus_target": "1x2",
+      "focus_correct": false,
+      "focus_confidence": "medium",
+      "uefa_url": "https://www.uefa.com/uefaeuropaleague/match/2050156--anderlecht-vs-hoffenheim/",
+      "fotmob_url": "https://www.fotmob.com/matches/hoffenheim-vs-anderlecht/2cn28e"
+    },
+    {
+      "match_id": "2050155",
+      "competition": "UEL",
+      "home_team": "Rennes",
+      "away_team": "GNK Dinamo",
+      "kickoff_in_snapshot": "2026-12-11T00:45:00+07:00",
+      "result_90m": [
+        2,
+        1
+      ],
+      "score_scenario": [
+        2,
+        2
+      ],
+      "score_scenario_correct": false,
+      "targets": {
+        "1x2": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        },
+        "btts": {
+          "pick": true,
+          "confidence": "medium",
+          "status": "provisional"
+        },
+        "total_2_5": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        }
+      },
+      "correct": {
+        "1x2": null,
+        "btts": true,
+        "total_2_5": null
+      },
+      "focus_target": "btts",
+      "focus_correct": true,
+      "focus_confidence": "medium",
+      "uefa_url": "https://www.uefa.com/uefaeuropaleague/match/2050155--rennes-vs-gnk-dinamo/",
+      "fotmob_url": "https://www.fotmob.com/matches/rennes-vs-dinamo-zagreb/3b64cn"
+    },
+    {
+      "match_id": "2050159",
+      "competition": "UEL",
+      "home_team": "Celje",
+      "away_team": "Olympiacos",
+      "kickoff_in_snapshot": "2026-12-11T00:45:00+07:00",
+      "result_90m": [
+        1,
+        1
+      ],
+      "score_scenario": [
+        1,
+        2
+      ],
+      "score_scenario_correct": false,
+      "targets": {
+        "1x2": {
+          "pick": "A",
+          "confidence": "medium",
+          "status": "provisional"
+        },
+        "btts": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        },
+        "total_2_5": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        }
+      },
+      "correct": {
+        "1x2": false,
+        "btts": null,
+        "total_2_5": null
+      },
+      "focus_target": "1x2",
+      "focus_correct": false,
+      "focus_confidence": "medium",
+      "uefa_url": "https://www.uefa.com/uefaeuropaleague/match/2050159--celje-vs-olympiacos/",
+      "fotmob_url": "https://www.fotmob.com/matches/nk-celje-vs-olympiacos/1gcmi4"
+    },
+    {
+      "match_id": "2050149",
+      "competition": "UEL",
+      "home_team": "Milan",
+      "away_team": "Sunderland",
+      "kickoff_in_snapshot": "2026-12-11T03:00:00+07:00",
+      "result_90m": [
+        3,
+        0
+      ],
+      "score_scenario": [
+        1,
+        0
+      ],
+      "score_scenario_correct": false,
+      "targets": {
+        "1x2": {
+          "pick": "H",
+          "confidence": "medium",
+          "status": "provisional"
+        },
+        "btts": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        },
+        "total_2_5": {
+          "pick": "under",
+          "confidence": "medium",
+          "status": "provisional"
+        }
+      },
+      "correct": {
+        "1x2": true,
+        "btts": null,
+        "total_2_5": false
+      },
+      "focus_target": "1x2",
+      "focus_correct": true,
+      "focus_confidence": "medium",
+      "uefa_url": "https://www.uefa.com/uefaeuropaleague/match/2050149--milan-vs-sunderland/",
+      "fotmob_url": "https://www.fotmob.com/matches/sunderland-vs-milan/2eemte"
+    },
+    {
+      "match_id": "2050158",
+      "competition": "UEL",
+      "home_team": "Bournemouth",
+      "away_team": "Viktoria Plzeň",
+      "kickoff_in_snapshot": "2026-12-11T03:00:00+07:00",
+      "result_90m": [
+        2,
+        3
+      ],
+      "score_scenario": [
+        2,
+        0
+      ],
+      "score_scenario_correct": false,
+      "targets": {
+        "1x2": {
+          "pick": "H",
+          "confidence": "relatively_strong",
+          "status": "provisional"
+        },
+        "btts": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        },
+        "total_2_5": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        }
+      },
+      "correct": {
+        "1x2": false,
+        "btts": null,
+        "total_2_5": null
+      },
+      "focus_target": "1x2",
+      "focus_correct": false,
+      "focus_confidence": "relatively_strong",
+      "uefa_url": "https://www.uefa.com/uefaeuropaleague/match/2050158--bournemouth-vs-viktoria-plzen/",
+      "fotmob_url": "https://www.fotmob.com/matches/viktoria-plzen-vs-afc-bournemouth/1sfl8q"
+    },
+    {
+      "match_id": "2050147",
+      "competition": "UEL",
+      "home_team": "Leverkusen",
+      "away_team": "Beşiktaş",
+      "kickoff_in_snapshot": "2026-12-11T03:00:00+07:00",
+      "result_90m": [
+        4,
+        0
+      ],
+      "score_scenario": [
+        2,
+        1
+      ],
+      "score_scenario_correct": false,
+      "targets": {
+        "1x2": {
+          "pick": "H",
+          "confidence": "medium",
+          "status": "provisional"
+        },
+        "btts": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        },
+        "total_2_5": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        }
+      },
+      "correct": {
+        "1x2": true,
+        "btts": null,
+        "total_2_5": null
+      },
+      "focus_target": "1x2",
+      "focus_correct": true,
+      "focus_confidence": "medium",
+      "uefa_url": "https://www.uefa.com/uefaeuropaleague/match/2050147--leverkusen-vs-besiktas/",
+      "fotmob_url": "https://www.fotmob.com/matches/bayer-leverkusen-vs-besiktas/2sf8er"
+    },
+    {
+      "match_id": "2050154",
+      "competition": "UEL",
+      "home_team": "Salzburg",
+      "away_team": "Sparta Praha",
+      "kickoff_in_snapshot": "2026-12-11T03:00:00+07:00",
+      "result_90m": [
+        1,
+        0
+      ],
+      "score_scenario": [
+        2,
+        1
+      ],
+      "score_scenario_correct": false,
+      "targets": {
+        "1x2": {
+          "pick": "H",
+          "confidence": "medium",
+          "status": "provisional"
+        },
+        "btts": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        },
+        "total_2_5": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        }
+      },
+      "correct": {
+        "1x2": true,
+        "btts": null,
+        "total_2_5": null
+      },
+      "focus_target": "1x2",
+      "focus_correct": true,
+      "focus_confidence": "medium",
+      "uefa_url": "https://www.uefa.com/uefaeuropaleague/match/2050154--salzburg-vs-sparta-praha/",
+      "fotmob_url": "https://www.fotmob.com/matches/salzburg-vs-sparta-prague/3e7b4x"
+    },
+    {
+      "match_id": "2050157",
+      "competition": "UEL",
+      "home_team": "Lech Poznań",
+      "away_team": "Ferencváros",
+      "kickoff_in_snapshot": "2026-12-11T03:00:00+07:00",
+      "result_90m": [
+        2,
+        1
+      ],
+      "score_scenario": [
+        0,
+        1
+      ],
+      "score_scenario_correct": false,
+      "targets": {
+        "1x2": {
+          "pick": "A",
+          "confidence": "medium",
+          "status": "provisional"
+        },
+        "btts": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        },
+        "total_2_5": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        }
+      },
+      "correct": {
+        "1x2": false,
+        "btts": null,
+        "total_2_5": null
+      },
+      "focus_target": "1x2",
+      "focus_correct": false,
+      "focus_confidence": "medium",
+      "uefa_url": "https://www.uefa.com/uefaeuropaleague/match/2050157--lech-poznan-vs-ferencvaros/",
+      "fotmob_url": "https://www.fotmob.com/matches/lech-poznan-vs-ferencvaros/w8auw"
+    },
+    {
+      "match_id": "2050150",
+      "competition": "UEL",
+      "home_team": "Lyon",
+      "away_team": "Union SG",
+      "kickoff_in_snapshot": "2026-12-11T03:00:00+07:00",
+      "result_90m": [
+        2,
+        2
+      ],
+      "score_scenario": null,
+      "score_scenario_correct": null,
+      "targets": {
+        "1x2": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        },
+        "btts": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        },
+        "total_2_5": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        }
+      },
+      "correct": {
+        "1x2": null,
+        "btts": null,
+        "total_2_5": null
+      },
+      "focus_target": null,
+      "focus_correct": null,
+      "focus_confidence": null,
+      "uefa_url": "https://www.uefa.com/uefaeuropaleague/match/2050150--lyon-vs-union-sg/",
+      "fotmob_url": "https://www.fotmob.com/matches/union-stgilloise-vs-lyon/2ljprp"
+    },
+    {
+      "match_id": "2050163",
+      "competition": "UEL",
+      "home_team": "Levski Sofia",
+      "away_team": "Lillestrøm",
+      "kickoff_in_snapshot": "2026-12-11T03:00:00+07:00",
+      "result_90m": [
+        3,
+        3
+      ],
+      "score_scenario": [
+        1,
+        0
+      ],
+      "score_scenario_correct": false,
+      "targets": {
+        "1x2": {
+          "pick": "H",
+          "confidence": "medium",
+          "status": "provisional"
+        },
+        "btts": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        },
+        "total_2_5": {
+          "pick": "under",
+          "confidence": "medium",
+          "status": "provisional"
+        }
+      },
+      "correct": {
+        "1x2": false,
+        "btts": null,
+        "total_2_5": false
+      },
+      "focus_target": "total_2_5",
+      "focus_correct": false,
+      "focus_confidence": "medium",
+      "uefa_url": "https://www.uefa.com/uefaeuropaleague/match/2050163--levski-sofia-vs-lillestrom/",
+      "fotmob_url": "https://www.fotmob.com/matches/lillestrom-vs-levski-sofia/2f4zca"
+    },
+    {
+      "match_id": "2050152",
+      "competition": "UEL",
+      "home_team": "Real Sociedad",
+      "away_team": "Torreense",
+      "kickoff_in_snapshot": "2026-12-11T03:00:00+07:00",
+      "result_90m": [
+        3,
+        2
+      ],
+      "score_scenario": [
+        2,
+        1
+      ],
+      "score_scenario_correct": false,
+      "targets": {
+        "1x2": {
+          "pick": "H",
+          "confidence": "medium",
+          "status": "provisional"
+        },
+        "btts": {
+          "pick": true,
+          "confidence": "medium",
+          "status": "provisional"
+        },
+        "total_2_5": {
+          "pick": "over",
+          "confidence": "medium",
+          "status": "provisional"
+        }
+      },
+      "correct": {
+        "1x2": true,
+        "btts": true,
+        "total_2_5": true
+      },
+      "focus_target": "total_2_5",
+      "focus_correct": true,
+      "focus_confidence": "medium",
+      "uefa_url": "https://www.uefa.com/uefaeuropaleague/match/2050152--real-sociedad-vs-torreense/",
+      "fotmob_url": "https://www.fotmob.com/matches/real-sociedad-vs-torreense/b99g5i2"
+    },
+    {
+      "match_id": "2050148",
+      "competition": "UEL",
+      "home_team": "Benfica",
+      "away_team": "OFI Crete",
+      "kickoff_in_snapshot": "2026-12-11T03:00:00+07:00",
+      "result_90m": [
+        6,
+        1
+      ],
+      "score_scenario": [
+        3,
+        0
+      ],
+      "score_scenario_correct": false,
+      "targets": {
+        "1x2": {
+          "pick": "H",
+          "confidence": "relatively_strong",
+          "status": "provisional"
+        },
+        "btts": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        },
+        "total_2_5": {
+          "pick": "over",
+          "confidence": "medium",
+          "status": "provisional"
+        }
+      },
+      "correct": {
+        "1x2": true,
+        "btts": null,
+        "total_2_5": true
+      },
+      "focus_target": "1x2",
+      "focus_correct": true,
+      "focus_confidence": "relatively_strong",
+      "uefa_url": "https://www.uefa.com/uefaeuropaleague/match/2050148--benfica-vs-ofi-crete/",
+      "fotmob_url": "https://www.fotmob.com/matches/ofi-crete-vs-benfica/2jfs4j"
+    },
+    {
+      "match_id": "2050382",
+      "competition": "UECL",
+      "home_team": "Copenhagen",
+      "away_team": "Lugano",
+      "kickoff_in_snapshot": "2026-12-11T00:45:00+07:00",
+      "result_90m": [
+        1,
+        1
+      ],
+      "score_scenario": [
+        1,
+        1
+      ],
+      "score_scenario_correct": true,
+      "targets": {
+        "1x2": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        },
+        "btts": {
+          "pick": true,
+          "confidence": "low",
+          "status": "provisional"
+        },
+        "total_2_5": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        }
+      },
+      "correct": {
+        "1x2": null,
+        "btts": true,
+        "total_2_5": null
+      },
+      "focus_target": "btts",
+      "focus_correct": true,
+      "focus_confidence": "low",
+      "uefa_url": "https://www.uefa.com/uefaconferenceleague/match/2050382--copenhagen-vs-lugano/",
+      "fotmob_url": "https://www.fotmob.com/matches/lugano-vs-fc-kobenhavn/26z56f"
+    },
+    {
+      "match_id": "2050397",
+      "competition": "UECL",
+      "home_team": "Iberia Tbilisi",
+      "away_team": "Crvena Zvezda",
+      "kickoff_in_snapshot": "2026-12-11T00:45:00+07:00",
+      "result_90m": [
+        0,
+        1
+      ],
+      "score_scenario": [
+        0,
+        2
+      ],
+      "score_scenario_correct": false,
+      "targets": {
+        "1x2": {
+          "pick": "A",
+          "confidence": "medium",
+          "status": "provisional"
+        },
+        "btts": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        },
+        "total_2_5": {
+          "pick": "under",
+          "confidence": "low",
+          "status": "provisional"
+        }
+      },
+      "correct": {
+        "1x2": true,
+        "btts": null,
+        "total_2_5": true
+      },
+      "focus_target": "1x2",
+      "focus_correct": true,
+      "focus_confidence": "medium",
+      "uefa_url": "https://www.uefa.com/uefaconferenceleague/match/2050397--iberia-tbilisi-vs-crvena-zvezda/",
+      "fotmob_url": "https://www.fotmob.com/matches/fk-crvena-zvezda-vs-iberia-1999/1ix4zau2"
+    },
+    {
+      "match_id": "2050384",
+      "competition": "UECL",
+      "home_team": "Getafe",
+      "away_team": "Inter Escaldes",
+      "kickoff_in_snapshot": "2026-12-11T00:45:00+07:00",
+      "result_90m": [
+        4,
+        1
+      ],
+      "score_scenario": [
+        1,
+        0
+      ],
+      "score_scenario_correct": false,
+      "targets": {
+        "1x2": {
+          "pick": "H",
+          "confidence": "low",
+          "status": "provisional"
+        },
+        "btts": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        },
+        "total_2_5": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        }
+      },
+      "correct": {
+        "1x2": true,
+        "btts": null,
+        "total_2_5": null
+      },
+      "focus_target": "1x2",
+      "focus_correct": true,
+      "focus_confidence": "low",
+      "uefa_url": "https://www.uefa.com/uefaconferenceleague/match/2050384--getafe-vs-inter-escaldes/",
+      "fotmob_url": "https://www.fotmob.com/matches/getafe-vs-inter-club-descaldes/2sawnz"
+    },
+    {
+      "match_id": "2050385",
+      "competition": "UECL",
+      "home_team": "KuPS Kuopio",
+      "away_team": "CSKA Sofia",
+      "kickoff_in_snapshot": "2026-12-11T00:45:00+07:00",
+      "result_90m": [
+        0,
+        1
+      ],
+      "score_scenario": [
+        0,
+        1
+      ],
+      "score_scenario_correct": true,
+      "targets": {
+        "1x2": {
+          "pick": "A",
+          "confidence": "medium",
+          "status": "provisional"
+        },
+        "btts": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        },
+        "total_2_5": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        }
+      },
+      "correct": {
+        "1x2": true,
+        "btts": null,
+        "total_2_5": null
+      },
+      "focus_target": "1x2",
+      "focus_correct": true,
+      "focus_confidence": "medium",
+      "uefa_url": "https://www.uefa.com/uefaconferenceleague/match/2050385--kups-kuopio-vs-cska-sofia/",
+      "fotmob_url": "https://www.fotmob.com/matches/kups-vs-cska-sofia/15pqf4"
+    },
+    {
+      "match_id": "2050386",
+      "competition": "UECL",
+      "home_team": "Lincoln Red Imps",
+      "away_team": "Midtjylland",
+      "kickoff_in_snapshot": "2026-12-11T00:45:00+07:00",
+      "result_90m": [
+        0,
+        4
+      ],
+      "score_scenario": [
+        0,
+        2
+      ],
+      "score_scenario_correct": false,
+      "targets": {
+        "1x2": {
+          "pick": "A",
+          "confidence": "relatively_strong",
+          "status": "analisis_layak"
+        },
+        "btts": {
+          "pick": false,
+          "confidence": "low",
+          "status": "analisis_layak"
+        },
+        "total_2_5": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        }
+      },
+      "correct": {
+        "1x2": true,
+        "btts": true,
+        "total_2_5": null
+      },
+      "focus_target": "1x2",
+      "focus_correct": true,
+      "focus_confidence": "relatively_strong",
+      "uefa_url": "https://www.uefa.com/uefaconferenceleague/match/2050386--l-red-imps-vs-midtjylland/",
+      "fotmob_url": "https://www.fotmob.com/matches/fc-midtjylland-vs-lincoln-red-imps-fc/1y9wpy5s"
+    },
+    {
+      "match_id": "2050392",
+      "competition": "UECL",
+      "home_team": "Riga",
+      "away_team": "Atalanta",
+      "kickoff_in_snapshot": "2026-12-11T00:45:00+07:00",
+      "result_90m": [
+        1,
+        6
+      ],
+      "score_scenario": [
+        1,
+        2
+      ],
+      "score_scenario_correct": false,
+      "targets": {
+        "1x2": {
+          "pick": "A",
+          "confidence": "relatively_strong",
+          "status": "provisional"
+        },
+        "btts": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        },
+        "total_2_5": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        }
+      },
+      "correct": {
+        "1x2": true,
+        "btts": null,
+        "total_2_5": null
+      },
+      "focus_target": "1x2",
+      "focus_correct": true,
+      "focus_confidence": "relatively_strong",
+      "uefa_url": "https://www.uefa.com/uefaconferenceleague/match/2050392--riga-vs-atalanta/",
+      "fotmob_url": "https://www.fotmob.com/matches/atalanta-vs-riga-fc/2k6118rk"
+    },
+    {
+      "match_id": "2050381",
+      "competition": "UECL",
+      "home_team": "Freiburg",
+      "away_team": "Panathinaikos",
+      "kickoff_in_snapshot": "2026-12-11T00:45:00+07:00",
+      "result_90m": [
+        2,
+        1
+      ],
+      "score_scenario": [
+        2,
+        1
+      ],
+      "score_scenario_correct": true,
+      "targets": {
+        "1x2": {
+          "pick": "H",
+          "confidence": "medium",
+          "status": "provisional"
+        },
+        "btts": {
+          "pick": true,
+          "confidence": "medium",
+          "status": "provisional"
+        },
+        "total_2_5": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        }
+      },
+      "correct": {
+        "1x2": true,
+        "btts": true,
+        "total_2_5": null
+      },
+      "focus_target": "btts",
+      "focus_correct": true,
+      "focus_confidence": "medium",
+      "uefa_url": "https://www.uefa.com/uefaconferenceleague/match/2050381--freiburg-vs-panathinaikos/",
+      "fotmob_url": "https://www.fotmob.com/matches/freiburg-vs-panathinaikos/2uj7qf"
+    },
+    {
+      "match_id": "2050388",
+      "competition": "UECL",
+      "home_team": "Brann",
+      "away_team": "Braga",
+      "kickoff_in_snapshot": "2026-12-11T00:45:00+07:00",
+      "result_90m": [
+        1,
+        0
+      ],
+      "score_scenario": [
+        1,
+        2
+      ],
+      "score_scenario_correct": false,
+      "targets": {
+        "1x2": {
+          "pick": "A",
+          "confidence": "medium",
+          "status": "provisional"
+        },
+        "btts": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        },
+        "total_2_5": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        }
+      },
+      "correct": {
+        "1x2": false,
+        "btts": null,
+        "total_2_5": null
+      },
+      "focus_target": "1x2",
+      "focus_correct": false,
+      "focus_confidence": "medium",
+      "uefa_url": "https://www.uefa.com/uefaconferenceleague/match/2050388--brann-vs-braga/",
+      "fotmob_url": "https://www.fotmob.com/matches/brann-vs-braga/2wgr5e"
+    },
+    {
+      "match_id": "2050391",
+      "competition": "UECL",
+      "home_team": "Trabzonspor",
+      "away_team": "Jablonec",
+      "kickoff_in_snapshot": "2026-12-11T00:45:00+07:00",
+      "result_90m": [
+        2,
+        0
+      ],
+      "score_scenario": [
+        1,
+        0
+      ],
+      "score_scenario_correct": false,
+      "targets": {
+        "1x2": {
+          "pick": "H",
+          "confidence": "medium",
+          "status": "provisional"
+        },
+        "btts": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        },
+        "total_2_5": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        }
+      },
+      "correct": {
+        "1x2": true,
+        "btts": null,
+        "total_2_5": null
+      },
+      "focus_target": "1x2",
+      "focus_correct": true,
+      "focus_confidence": "medium",
+      "uefa_url": "https://www.uefa.com/uefaconferenceleague/match/2050391--trabzonspor-vs-jablonec/",
+      "fotmob_url": "https://www.fotmob.com/matches/jablonec-vs-trabzonspor/2ja5ct"
+    },
+    {
+      "match_id": "2050394",
+      "competition": "UECL",
+      "home_team": "Aarhus",
+      "away_team": "Twente",
+      "kickoff_in_snapshot": "2026-12-11T03:00:00+07:00",
+      "result_90m": [
+        1,
+        0
+      ],
+      "score_scenario": null,
+      "score_scenario_correct": null,
+      "targets": {
+        "1x2": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        },
+        "btts": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        },
+        "total_2_5": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        }
+      },
+      "correct": {
+        "1x2": null,
+        "btts": null,
+        "total_2_5": null
+      },
+      "focus_target": null,
+      "focus_correct": null,
+      "focus_confidence": null,
+      "uefa_url": "https://www.uefa.com/uefaconferenceleague/match/2050394--aarhus-vs-twente/",
+      "fotmob_url": "https://www.fotmob.com/matches/agf-vs-fc-twente/2auppm"
+    },
+    {
+      "match_id": "2050383",
+      "competition": "UECL",
+      "home_team": "Brighton",
+      "away_team": "Monaco",
+      "kickoff_in_snapshot": "2026-12-11T03:00:00+07:00",
+      "result_90m": [
+        2,
+        2
+      ],
+      "score_scenario": null,
+      "score_scenario_correct": null,
+      "targets": {
+        "1x2": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        },
+        "btts": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        },
+        "total_2_5": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        }
+      },
+      "correct": {
+        "1x2": null,
+        "btts": null,
+        "total_2_5": null
+      },
+      "focus_target": null,
+      "focus_correct": null,
+      "focus_confidence": null,
+      "uefa_url": "https://www.uefa.com/uefaconferenceleague/match/2050383--brighton-vs-monaco/",
+      "fotmob_url": "https://www.fotmob.com/matches/monaco-vs-brighton-hove-albion/3bh9za"
+    },
+    {
+      "match_id": "2050395",
+      "competition": "UECL",
+      "home_team": "Thun",
+      "away_team": "Gent",
+      "kickoff_in_snapshot": "2026-12-11T03:00:00+07:00",
+      "result_90m": [
+        2,
+        3
+      ],
+      "score_scenario": null,
+      "score_scenario_correct": null,
+      "targets": {
+        "1x2": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        },
+        "btts": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        },
+        "total_2_5": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        }
+      },
+      "correct": {
+        "1x2": null,
+        "btts": null,
+        "total_2_5": null
+      },
+      "focus_target": null,
+      "focus_correct": null,
+      "focus_confidence": null,
+      "uefa_url": "https://www.uefa.com/uefaconferenceleague/match/2050395--thun-vs-gent/",
+      "fotmob_url": "https://www.fotmob.com/matches/gent-vs-thun/3d9hwk"
+    },
+    {
+      "match_id": "2050389",
+      "competition": "UECL",
+      "home_team": "Hearts",
+      "away_team": "Borac",
+      "kickoff_in_snapshot": "2026-12-11T03:00:00+07:00",
+      "result_90m": [
+        1,
+        0
+      ],
+      "score_scenario": [
+        2,
+        1
+      ],
+      "score_scenario_correct": false,
+      "targets": {
+        "1x2": {
+          "pick": "H",
+          "confidence": "medium",
+          "status": "provisional"
+        },
+        "btts": {
+          "pick": true,
+          "confidence": "medium",
+          "status": "provisional"
+        },
+        "total_2_5": {
+          "pick": "over",
+          "confidence": "medium",
+          "status": "provisional"
+        }
+      },
+      "correct": {
+        "1x2": true,
+        "btts": false,
+        "total_2_5": false
+      },
+      "focus_target": "total_2_5",
+      "focus_correct": false,
+      "focus_confidence": "medium",
+      "uefa_url": "https://www.uefa.com/uefaconferenceleague/match/2050389--hearts-vs-borac/",
+      "fotmob_url": "https://www.fotmob.com/matches/heart-midlothian-vs-borac-banja-luka/3asu5k"
+    },
+    {
+      "match_id": "2050393",
+      "competition": "UECL",
+      "home_team": "Hajduk Split",
+      "away_team": "Nordsjælland",
+      "kickoff_in_snapshot": "2026-12-11T03:00:00+07:00",
+      "result_90m": [
+        0,
+        4
+      ],
+      "score_scenario": null,
+      "score_scenario_correct": null,
+      "targets": {
+        "1x2": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        },
+        "btts": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        },
+        "total_2_5": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        }
+      },
+      "correct": {
+        "1x2": null,
+        "btts": null,
+        "total_2_5": null
+      },
+      "focus_target": null,
+      "focus_correct": null,
+      "focus_confidence": null,
+      "uefa_url": "https://www.uefa.com/uefaconferenceleague/match/2050393--hajduk-split-vs-nordsj%C3%A6lland/",
+      "fotmob_url": "https://www.fotmob.com/matches/hajduk-split-vs-nordsjaelland/3fd3fo"
+    },
+    {
+      "match_id": "2050387",
+      "competition": "UECL",
+      "home_team": "Sint-Truidense",
+      "away_team": "Ajax",
+      "kickoff_in_snapshot": "2026-12-11T03:00:00+07:00",
+      "result_90m": [
+        2,
+        0
+      ],
+      "score_scenario": [
+        1,
+        2
+      ],
+      "score_scenario_correct": false,
+      "targets": {
+        "1x2": {
+          "pick": "A",
+          "confidence": "low",
+          "status": "provisional"
+        },
+        "btts": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        },
+        "total_2_5": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        }
+      },
+      "correct": {
+        "1x2": false,
+        "btts": null,
+        "total_2_5": null
+      },
+      "focus_target": "1x2",
+      "focus_correct": false,
+      "focus_confidence": "low",
+      "uefa_url": "https://www.uefa.com/uefaconferenceleague/match/2050387--sint-truidense-vs-ajax/",
+      "fotmob_url": "https://www.fotmob.com/matches/ajax-vs-sttruiden/2uvzmm"
+    },
+    {
+      "match_id": "2050398",
+      "competition": "UECL",
+      "home_team": "Egnatia",
+      "away_team": "Kauno Žalgiris",
+      "kickoff_in_snapshot": "2026-12-11T03:00:00+07:00",
+      "result_90m": [
+        3,
+        1
+      ],
+      "score_scenario": [
+        1,
+        0
+      ],
+      "score_scenario_correct": false,
+      "targets": {
+        "1x2": {
+          "pick": "H",
+          "confidence": "medium",
+          "status": "provisional"
+        },
+        "btts": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        },
+        "total_2_5": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        }
+      },
+      "correct": {
+        "1x2": true,
+        "btts": null,
+        "total_2_5": null
+      },
+      "focus_target": "1x2",
+      "focus_correct": true,
+      "focus_confidence": "medium",
+      "uefa_url": "https://www.uefa.com/uefaconferenceleague/match/2050398--egnatia-vs-kauno-zalgiris/",
+      "fotmob_url": "https://www.fotmob.com/matches/egnatia-vs-fk-kauno-zalgiris/1acc4q1m"
+    },
+    {
+      "match_id": "2050396",
+      "competition": "UECL",
+      "home_team": "Mjällby",
+      "away_team": "Pafos",
+      "kickoff_in_snapshot": "2026-12-11T03:00:00+07:00",
+      "result_90m": [
+        0,
+        1
+      ],
+      "score_scenario": [
+        1,
+        0
+      ],
+      "score_scenario_correct": false,
+      "targets": {
+        "1x2": {
+          "pick": "H",
+          "confidence": "medium",
+          "status": "provisional"
+        },
+        "btts": {
+          "pick": null,
+          "confidence": null,
+          "status": "observasi"
+        },
+        "total_2_5": {
+          "pick": "under",
+          "confidence": "medium",
+          "status": "provisional"
+        }
+      },
+      "correct": {
+        "1x2": false,
+        "btts": null,
+        "total_2_5": true
+      },
+      "focus_target": "total_2_5",
+      "focus_correct": true,
+      "focus_confidence": "medium",
+      "uefa_url": "https://www.uefa.com/uefaconferenceleague/match/2050396--mjallby-vs-pafos/",
+      "fotmob_url": "https://www.fotmob.com/matches/pafos-fc-vs-mjallby/vdaej"
+    }
+  ]
+}
