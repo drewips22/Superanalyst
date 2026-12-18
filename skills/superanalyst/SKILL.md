@@ -9,6 +9,8 @@ Susun analisis dalam urutan **data → pola → keputusan**. Jawab dalam bahasa 
 
 ## Pilih pekerjaan
 
+- **poly** hanya atas permintaan eksplisit. Baca [panduan poly](../../poly/README.md) di checkout Superanalyst. Jalankan `python -m poly` dari akar repo dan laporkan terpisah. Bila modul tidak tersedia, sebutkan keterbatasan. Jangan mengatasnamakan poly untuk tebakan manual.
+
 - **Prediksi:** gunakan [Model Utama](references/unl-baseline.md) sebagai pilihan default untuk laga klub dan tim nasional. Tampilkan nama **Model Utama** pada laporan, tabel, dan gambar baru. Jalankan varian eksperimen hanya jika pengguna memintanya.
 - **Pertandingan persahabatan:** tambahkan [pemeriksaan konteks persahabatan](references/friendly-context.md). Lima laga kompetitif tetap ditampilkan, dengan uji coba terbaru dan relevansi skuad/pelatih dibaca terpisah; belum ada bobot numerik baru.
 - **Menerbitkan atau memperbarui prediksi:** ikuti [jurnal keputusan v1.2](references/decision-journal.md), yang melengkapi protokol v1.1. Gunakan kembali keputusan tersimpan untuk input dan cutoff yang sama; revisi memerlukan alasan serta snapshot baru. Metode dan bobot acuan tetap.

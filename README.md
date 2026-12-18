@@ -6,6 +6,10 @@ Superanalyst adalah repo skill untuk Codex. Isinya mengubah rancangan analisis m
 
 **Status · Model Utama sebagai default (v0.4.4).** Superanalyst menggunakan [Model Utama](skills/superanalyst/references/unl-baseline.md), pendekatan kualitatif untuk laga klub dan tim nasional. Repo publik [drewips22/Superanalyst](https://github.com/drewips22/Superanalyst) terbuka untuk pengujian, reproduksi penelitian, dan masukan. Contoh dalam `examples/` bersifat sintetis. Studi nyata tersedia di `backtests/`.
 
+## Model eksperimen poly
+
+Jika diminta eksplisit, gunakan [poly](poly/README.md) untuk simulasi combo total gol 90 menit, perbandingan harga dan evaluasi terpisah. Jalankan dari akar repo dengan `python -m poly --help`. Model Utama tetap default.
+
 ## Beta test
 
 Superanalyst masih dikembangkan. Hasil awal tidak menjamin akurasi jangka panjang; probabilitas untuk penggunaan langsung belum disahkan kalibrasinya. Kerangka data → pola → keputusan dapat dipakai lintas kompetisi, sementara model, parameter dan tingkat keyakinannya perlu diuji sesuai kompetisi serta waktu prediksi. Analisis menjadi bahan pertimbangan, bukan hasil mutlak.
