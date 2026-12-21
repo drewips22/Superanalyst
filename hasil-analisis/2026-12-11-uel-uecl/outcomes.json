@@ -1,0 +1,527 @@
+[
+  {
+    "match_id": "2050151",
+    "scope": "90m",
+    "status": "completed",
+    "home_goals": 1,
+    "away_goals": 0,
+    "completed_date_utc": "2026-12-10",
+    "finished_at": null,
+    "kickoff_reported_by_fotmob": "2026-12-10T17:45:00Z",
+    "verified_at": "2026-12-11T05:53:32+07:00",
+    "sources": {
+      "uefa": "https://www.uefa.com/uefaeuropaleague/match/2050151--az-alkmaar-vs-sturm-graz/",
+      "fotmob": "https://www.fotmob.com/matches/sturm-graz-vs-az-alkmaar/3dzxgz"
+    }
+  },
+  {
+    "match_id": "2050164",
+    "scope": "90m",
+    "status": "completed",
+    "home_goals": 2,
+    "away_goals": 3,
+    "completed_date_utc": "2026-12-10",
+    "finished_at": null,
+    "kickoff_reported_by_fotmob": "2026-12-10T17:45:00Z",
+    "verified_at": "2026-12-11T05:53:32+07:00",
+    "sources": {
+      "uefa": "https://www.uefa.com/uefaeuropaleague/match/2050164--ararat-armenia-vs-n-e-c/",
+      "fotmob": "https://www.fotmob.com/matches/nec-nijmegen-vs-ararat-armenia/4vov28l4"
+    }
+  },
+  {
+    "match_id": "2050162",
+    "scope": "90m",
+    "status": "completed",
+    "home_goals": 1,
+    "away_goals": 5,
+    "completed_date_utc": "2026-12-10",
+    "finished_at": null,
+    "kickoff_reported_by_fotmob": "2026-12-10T17:45:00Z",
+    "verified_at": "2026-12-11T05:53:32+07:00",
+    "sources": {
+      "uefa": "https://www.uefa.com/uefaeuropaleague/match/2050162--h-beer-sheva-vs-juventus/",
+      "fotmob": "https://www.fotmob.com/matches/hapoel-beer-sheva-vs-juventus/36trhd"
+    }
+  },
+  {
+    "match_id": "2050160",
+    "scope": "90m",
+    "status": "completed",
+    "home_goals": 2,
+    "away_goals": 2,
+    "completed_date_utc": "2026-12-10",
+    "finished_at": null,
+    "kickoff_reported_by_fotmob": "2026-12-10T17:45:00Z",
+    "verified_at": "2026-12-11T05:53:32+07:00",
+    "sources": {
+      "uefa": "https://www.uefa.com/uefaeuropaleague/match/2050160--jagiellonia-vs-crystal-palace/",
+      "fotmob": "https://www.fotmob.com/matches/jagiellonia-biaystok-vs-crystal-palace/15c8la"
+    }
+  },
+  {
+    "match_id": "2050153",
+    "scope": "90m",
+    "status": "completed",
+    "home_goals": 1,
+    "away_goals": 1,
+    "completed_date_utc": "2026-12-10",
+    "finished_at": null,
+    "kickoff_reported_by_fotmob": "2026-12-10T17:45:00Z",
+    "verified_at": "2026-12-11T05:53:32+07:00",
+    "sources": {
+      "uefa": "https://www.uefa.com/uefaeuropaleague/match/2050153--marseille-vs-celta/",
+      "fotmob": "https://www.fotmob.com/matches/marseille-vs-celta-vigo/2tx08b"
+    }
+  },
+  {
+    "match_id": "2050161",
+    "scope": "90m",
+    "status": "completed",
+    "home_goals": 2,
+    "away_goals": 3,
+    "completed_date_utc": "2026-12-10",
+    "finished_at": null,
+    "kickoff_reported_by_fotmob": "2026-12-10T17:45:00Z",
+    "verified_at": "2026-12-11T05:53:32+07:00",
+    "sources": {
+      "uefa": "https://www.uefa.com/uefaeuropaleague/match/2050161--omonia-vs-celtic/",
+      "fotmob": "https://www.fotmob.com/matches/omonia-nicosia-vs-celtic/2o4oem"
+    }
+  },
+  {
+    "match_id": "2050156",
+    "scope": "90m",
+    "status": "completed",
+    "home_goals": 1,
+    "away_goals": 4,
+    "completed_date_utc": "2026-12-10",
+    "finished_at": null,
+    "kickoff_reported_by_fotmob": "2026-12-10T17:45:00Z",
+    "verified_at": "2026-12-11T05:53:32+07:00",
+    "sources": {
+      "uefa": "https://www.uefa.com/uefaeuropaleague/match/2050156--anderlecht-vs-hoffenheim/",
+      "fotmob": "https://www.fotmob.com/matches/hoffenheim-vs-anderlecht/2cn28e"
+    }
+  },
+  {
+    "match_id": "2050155",
+    "scope": "90m",
+    "status": "completed",
+    "home_goals": 2,
+    "away_goals": 1,
+    "completed_date_utc": "2026-12-10",
+    "finished_at": null,
+    "kickoff_reported_by_fotmob": "2026-12-10T17:45:00Z",
+    "verified_at": "2026-12-11T05:53:32+07:00",
+    "sources": {
+      "uefa": "https://www.uefa.com/uefaeuropaleague/match/2050155--rennes-vs-gnk-dinamo/",
+      "fotmob": "https://www.fotmob.com/matches/rennes-vs-dinamo-zagreb/3b64cn"
+    }
+  },
+  {
+    "match_id": "2050159",
+    "scope": "90m",
+    "status": "completed",
+    "home_goals": 1,
+    "away_goals": 1,
+    "completed_date_utc": "2026-12-10",
+    "finished_at": null,
+    "kickoff_reported_by_fotmob": "2026-12-10T17:45:00Z",
+    "verified_at": "2026-12-11T05:53:32+07:00",
+    "sources": {
+      "uefa": "https://www.uefa.com/uefaeuropaleague/match/2050159--celje-vs-olympiacos/",
+      "fotmob": "https://www.fotmob.com/matches/nk-celje-vs-olympiacos/1gcmi4"
+    }
+  },
+  {
+    "match_id": "2050149",
+    "scope": "90m",
+    "status": "completed",
+    "home_goals": 3,
+    "away_goals": 0,
+    "completed_date_utc": "2026-12-10",
+    "finished_at": null,
+    "kickoff_reported_by_fotmob": "2026-12-10T20:00:00Z",
+    "verified_at": "2026-12-11T05:53:32+07:00",
+    "sources": {
+      "uefa": "https://www.uefa.com/uefaeuropaleague/match/2050149--milan-vs-sunderland/",
+      "fotmob": "https://www.fotmob.com/matches/sunderland-vs-milan/2eemte"
+    }
+  },
+  {
+    "match_id": "2050158",
+    "scope": "90m",
+    "status": "completed",
+    "home_goals": 2,
+    "away_goals": 3,
+    "completed_date_utc": "2026-12-10",
+    "finished_at": null,
+    "kickoff_reported_by_fotmob": "2026-12-10T20:00:00Z",
+    "verified_at": "2026-12-11T05:53:32+07:00",
+    "sources": {
+      "uefa": "https://www.uefa.com/uefaeuropaleague/match/2050158--bournemouth-vs-viktoria-plzen/",
+      "fotmob": "https://www.fotmob.com/matches/viktoria-plzen-vs-afc-bournemouth/1sfl8q"
+    }
+  },
+  {
+    "match_id": "2050147",
+    "scope": "90m",
+    "status": "completed",
+    "home_goals": 4,
+    "away_goals": 0,
+    "completed_date_utc": "2026-12-10",
+    "finished_at": null,
+    "kickoff_reported_by_fotmob": "2026-12-10T20:15:00Z",
+    "verified_at": "2026-12-11T05:53:32+07:00",
+    "sources": {
+      "uefa": "https://www.uefa.com/uefaeuropaleague/match/2050147--leverkusen-vs-besiktas/",
+      "fotmob": "https://www.fotmob.com/matches/bayer-leverkusen-vs-besiktas/2sf8er"
+    }
+  },
+  {
+    "match_id": "2050154",
+    "scope": "90m",
+    "status": "completed",
+    "home_goals": 1,
+    "away_goals": 0,
+    "completed_date_utc": "2026-12-10",
+    "finished_at": null,
+    "kickoff_reported_by_fotmob": "2026-12-10T20:00:00Z",
+    "verified_at": "2026-12-11T05:53:32+07:00",
+    "sources": {
+      "uefa": "https://www.uefa.com/uefaeuropaleague/match/2050154--salzburg-vs-sparta-praha/",
+      "fotmob": "https://www.fotmob.com/matches/salzburg-vs-sparta-prague/3e7b4x"
+    }
+  },
+  {
+    "match_id": "2050157",
+    "scope": "90m",
+    "status": "completed",
+    "home_goals": 2,
+    "away_goals": 1,
+    "completed_date_utc": "2026-12-10",
+    "finished_at": null,
+    "kickoff_reported_by_fotmob": "2026-12-10T20:00:00Z",
+    "verified_at": "2026-12-11T05:53:32+07:00",
+    "sources": {
+      "uefa": "https://www.uefa.com/uefaeuropaleague/match/2050157--lech-poznan-vs-ferencvaros/",
+      "fotmob": "https://www.fotmob.com/matches/lech-poznan-vs-ferencvaros/w8auw"
+    }
+  },
+  {
+    "match_id": "2050150",
+    "scope": "90m",
+    "status": "completed",
+    "home_goals": 2,
+    "away_goals": 2,
+    "completed_date_utc": "2026-12-10",
+    "finished_at": null,
+    "kickoff_reported_by_fotmob": "2026-12-10T20:00:00Z",
+    "verified_at": "2026-12-11T05:53:32+07:00",
+    "sources": {
+      "uefa": "https://www.uefa.com/uefaeuropaleague/match/2050150--lyon-vs-union-sg/",
+      "fotmob": "https://www.fotmob.com/matches/union-stgilloise-vs-lyon/2ljprp"
+    }
+  },
+  {
+    "match_id": "2050163",
+    "scope": "90m",
+    "status": "completed",
+    "home_goals": 3,
+    "away_goals": 3,
+    "completed_date_utc": "2026-12-10",
+    "finished_at": null,
+    "kickoff_reported_by_fotmob": "2026-12-10T20:00:00Z",
+    "verified_at": "2026-12-11T05:53:32+07:00",
+    "sources": {
+      "uefa": "https://www.uefa.com/uefaeuropaleague/match/2050163--levski-sofia-vs-lillestrom/",
+      "fotmob": "https://www.fotmob.com/matches/lillestrom-vs-levski-sofia/2f4zca"
+    }
+  },
+  {
+    "match_id": "2050152",
+    "scope": "90m",
+    "status": "completed",
+    "home_goals": 3,
+    "away_goals": 2,
+    "completed_date_utc": "2026-12-10",
+    "finished_at": null,
+    "kickoff_reported_by_fotmob": "2026-12-10T20:00:00Z",
+    "verified_at": "2026-12-11T05:53:32+07:00",
+    "sources": {
+      "uefa": "https://www.uefa.com/uefaeuropaleague/match/2050152--real-sociedad-vs-torreense/",
+      "fotmob": "https://www.fotmob.com/matches/real-sociedad-vs-torreense/b99g5i2"
+    }
+  },
+  {
+    "match_id": "2050148",
+    "scope": "90m",
+    "status": "completed",
+    "home_goals": 6,
+    "away_goals": 1,
+    "completed_date_utc": "2026-12-10",
+    "finished_at": null,
+    "kickoff_reported_by_fotmob": "2026-12-10T20:00:00Z",
+    "verified_at": "2026-12-11T05:53:32+07:00",
+    "sources": {
+      "uefa": "https://www.uefa.com/uefaeuropaleague/match/2050148--benfica-vs-ofi-crete/",
+      "fotmob": "https://www.fotmob.com/matches/ofi-crete-vs-benfica/2jfs4j"
+    }
+  },
+  {
+    "match_id": "2050382",
+    "scope": "90m",
+    "status": "completed",
+    "home_goals": 1,
+    "away_goals": 1,
+    "completed_date_utc": "2026-12-10",
+    "finished_at": null,
+    "kickoff_reported_by_fotmob": "2026-12-10T17:45:00Z",
+    "verified_at": "2026-12-11T05:53:32+07:00",
+    "sources": {
+      "uefa": "https://www.uefa.com/uefaconferenceleague/match/2050382--copenhagen-vs-lugano/",
+      "fotmob": "https://www.fotmob.com/matches/lugano-vs-fc-kobenhavn/26z56f"
+    }
+  },
+  {
+    "match_id": "2050397",
+    "scope": "90m",
+    "status": "completed",
+    "home_goals": 0,
+    "away_goals": 1,
+    "completed_date_utc": "2026-12-10",
+    "finished_at": null,
+    "kickoff_reported_by_fotmob": "2026-12-10T17:45:00Z",
+    "verified_at": "2026-12-11T05:53:32+07:00",
+    "sources": {
+      "uefa": "https://www.uefa.com/uefaconferenceleague/match/2050397--iberia-tbilisi-vs-crvena-zvezda/",
+      "fotmob": "https://www.fotmob.com/matches/fk-crvena-zvezda-vs-iberia-1999/1ix4zau2"
+    }
+  },
+  {
+    "match_id": "2050384",
+    "scope": "90m",
+    "status": "completed",
+    "home_goals": 4,
+    "away_goals": 1,
+    "completed_date_utc": "2026-12-10",
+    "finished_at": null,
+    "kickoff_reported_by_fotmob": "2026-12-10T17:45:00Z",
+    "verified_at": "2026-12-11T05:53:32+07:00",
+    "sources": {
+      "uefa": "https://www.uefa.com/uefaconferenceleague/match/2050384--getafe-vs-inter-escaldes/",
+      "fotmob": "https://www.fotmob.com/matches/getafe-vs-inter-club-descaldes/2sawnz"
+    }
+  },
+  {
+    "match_id": "2050385",
+    "scope": "90m",
+    "status": "completed",
+    "home_goals": 0,
+    "away_goals": 1,
+    "completed_date_utc": "2026-12-10",
+    "finished_at": null,
+    "kickoff_reported_by_fotmob": "2026-12-10T17:45:00Z",
+    "verified_at": "2026-12-11T05:53:32+07:00",
+    "sources": {
+      "uefa": "https://www.uefa.com/uefaconferenceleague/match/2050385--kups-kuopio-vs-cska-sofia/",
+      "fotmob": "https://www.fotmob.com/matches/kups-vs-cska-sofia/15pqf4"
+    }
+  },
+  {
+    "match_id": "2050386",
+    "scope": "90m",
+    "status": "completed",
+    "home_goals": 0,
+    "away_goals": 4,
+    "completed_date_utc": "2026-12-10",
+    "finished_at": null,
+    "kickoff_reported_by_fotmob": "2026-12-10T17:45:00Z",
+    "verified_at": "2026-12-11T05:53:32+07:00",
+    "sources": {
+      "uefa": "https://www.uefa.com/uefaconferenceleague/match/2050386--l-red-imps-vs-midtjylland/",
+      "fotmob": "https://www.fotmob.com/matches/fc-midtjylland-vs-lincoln-red-imps-fc/1y9wpy5s"
+    }
+  },
+  {
+    "match_id": "2050392",
+    "scope": "90m",
+    "status": "completed",
+    "home_goals": 1,
+    "away_goals": 6,
+    "completed_date_utc": "2026-12-10",
+    "finished_at": null,
+    "kickoff_reported_by_fotmob": "2026-12-10T17:45:00Z",
+    "verified_at": "2026-12-11T05:53:32+07:00",
+    "sources": {
+      "uefa": "https://www.uefa.com/uefaconferenceleague/match/2050392--riga-vs-atalanta/",
+      "fotmob": "https://www.fotmob.com/matches/atalanta-vs-riga-fc/2k6118rk"
+    }
+  },
+  {
+    "match_id": "2050381",
+    "scope": "90m",
+    "status": "completed",
+    "home_goals": 2,
+    "away_goals": 1,
+    "completed_date_utc": "2026-12-10",
+    "finished_at": null,
+    "kickoff_reported_by_fotmob": "2026-12-10T17:45:00Z",
+    "verified_at": "2026-12-11T05:53:32+07:00",
+    "sources": {
+      "uefa": "https://www.uefa.com/uefaconferenceleague/match/2050381--freiburg-vs-panathinaikos/",
+      "fotmob": "https://www.fotmob.com/matches/freiburg-vs-panathinaikos/2uj7qf"
+    }
+  },
+  {
+    "match_id": "2050388",
+    "scope": "90m",
+    "status": "completed",
+    "home_goals": 1,
+    "away_goals": 0,
+    "completed_date_utc": "2026-12-10",
+    "finished_at": null,
+    "kickoff_reported_by_fotmob": "2026-12-10T17:45:00Z",
+    "verified_at": "2026-12-11T05:53:32+07:00",
+    "sources": {
+      "uefa": "https://www.uefa.com/uefaconferenceleague/match/2050388--brann-vs-braga/",
+      "fotmob": "https://www.fotmob.com/matches/brann-vs-braga/2wgr5e"
+    }
+  },
+  {
+    "match_id": "2050391",
+    "scope": "90m",
+    "status": "completed",
+    "home_goals": 2,
+    "away_goals": 0,
+    "completed_date_utc": "2026-12-10",
+    "finished_at": null,
+    "kickoff_reported_by_fotmob": "2026-12-10T17:45:00Z",
+    "verified_at": "2026-12-11T05:53:32+07:00",
+    "sources": {
+      "uefa": "https://www.uefa.com/uefaconferenceleague/match/2050391--trabzonspor-vs-jablonec/",
+      "fotmob": "https://www.fotmob.com/matches/jablonec-vs-trabzonspor/2ja5ct"
+    }
+  },
+  {
+    "match_id": "2050394",
+    "scope": "90m",
+    "status": "completed",
+    "home_goals": 1,
+    "away_goals": 0,
+    "completed_date_utc": "2026-12-10",
+    "finished_at": null,
+    "kickoff_reported_by_fotmob": "2026-12-10T20:00:00Z",
+    "verified_at": "2026-12-11T05:53:32+07:00",
+    "sources": {
+      "uefa": "https://www.uefa.com/uefaconferenceleague/match/2050394--aarhus-vs-twente/",
+      "fotmob": "https://www.fotmob.com/matches/agf-vs-fc-twente/2auppm"
+    }
+  },
+  {
+    "match_id": "2050383",
+    "scope": "90m",
+    "status": "completed",
+    "home_goals": 2,
+    "away_goals": 2,
+    "completed_date_utc": "2026-12-10",
+    "finished_at": null,
+    "kickoff_reported_by_fotmob": "2026-12-10T20:00:00Z",
+    "verified_at": "2026-12-11T05:53:32+07:00",
+    "sources": {
+      "uefa": "https://www.uefa.com/uefaconferenceleague/match/2050383--brighton-vs-monaco/",
+      "fotmob": "https://www.fotmob.com/matches/monaco-vs-brighton-hove-albion/3bh9za"
+    }
+  },
+  {
+    "match_id": "2050395",
+    "scope": "90m",
+    "status": "completed",
+    "home_goals": 2,
+    "away_goals": 3,
+    "completed_date_utc": "2026-12-10",
+    "finished_at": null,
+    "kickoff_reported_by_fotmob": "2026-12-10T20:00:00Z",
+    "verified_at": "2026-12-11T05:53:32+07:00",
+    "sources": {
+      "uefa": "https://www.uefa.com/uefaconferenceleague/match/2050395--thun-vs-gent/",
+      "fotmob": "https://www.fotmob.com/matches/gent-vs-thun/3d9hwk"
+    }
+  },
+  {
+    "match_id": "2050389",
+    "scope": "90m",
+    "status": "completed",
+    "home_goals": 1,
+    "away_goals": 0,
+    "completed_date_utc": "2026-12-10",
+    "finished_at": null,
+    "kickoff_reported_by_fotmob": "2026-12-10T20:00:00Z",
+    "verified_at": "2026-12-11T05:53:32+07:00",
+    "sources": {
+      "uefa": "https://www.uefa.com/uefaconferenceleague/match/2050389--hearts-vs-borac/",
+      "fotmob": "https://www.fotmob.com/matches/heart-midlothian-vs-borac-banja-luka/3asu5k"
+    }
+  },
+  {
+    "match_id": "2050393",
+    "scope": "90m",
+    "status": "completed",
+    "home_goals": 0,
+    "away_goals": 4,
+    "completed_date_utc": "2026-12-10",
+    "finished_at": null,
+    "kickoff_reported_by_fotmob": "2026-12-10T20:00:00Z",
+    "verified_at": "2026-12-11T05:53:32+07:00",
+    "sources": {
+      "uefa": "https://www.uefa.com/uefaconferenceleague/match/2050393--hajduk-split-vs-nordsj%C3%A6lland/",
+      "fotmob": "https://www.fotmob.com/matches/hajduk-split-vs-nordsjaelland/3fd3fo"
+    }
+  },
+  {
+    "match_id": "2050387",
+    "scope": "90m",
+    "status": "completed",
+    "home_goals": 2,
+    "away_goals": 0,
+    "completed_date_utc": "2026-12-10",
+    "finished_at": null,
+    "kickoff_reported_by_fotmob": "2026-12-10T20:00:00Z",
+    "verified_at": "2026-12-11T05:53:32+07:00",
+    "sources": {
+      "uefa": "https://www.uefa.com/uefaconferenceleague/match/2050387--sint-truidense-vs-ajax/",
+      "fotmob": "https://www.fotmob.com/matches/ajax-vs-sttruiden/2uvzmm"
+    }
+  },
+  {
+    "match_id": "2050398",
+    "scope": "90m",
+    "status": "completed",
+    "home_goals": 3,
+    "away_goals": 1,
+    "completed_date_utc": "2026-12-10",
+    "finished_at": null,
+    "kickoff_reported_by_fotmob": "2026-12-10T20:00:00Z",
+    "verified_at": "2026-12-11T05:53:32+07:00",
+    "sources": {
+      "uefa": "https://www.uefa.com/uefaconferenceleague/match/2050398--egnatia-vs-kauno-zalgiris/",
+      "fotmob": "https://www.fotmob.com/matches/egnatia-vs-fk-kauno-zalgiris/1acc4q1m"
+    }
+  },
+  {
+    "match_id": "2050396",
+    "scope": "90m",
+    "status": "completed",
+    "home_goals": 0,
+    "away_goals": 1,
+    "completed_date_utc": "2026-12-10",
+    "finished_at": null,
+    "kickoff_reported_by_fotmob": "2026-12-10T20:00:00Z",
+    "verified_at": "2026-12-11T05:53:32+07:00",
+    "sources": {
+      "uefa": "https://www.uefa.com/uefaconferenceleague/match/2050396--mjallby-vs-pafos/",
+      "fotmob": "https://www.fotmob.com/matches/pafos-fc-vs-mjallby/vdaej"
+    }
+  }
+]
